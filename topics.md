@@ -8,7 +8,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-11-28 · Lonar Crater, India: a lake made by a meteorite
 - [x] 2026-11-29 · The Antikythera Mechanism: a 2,000-year-old computer
 - [x] 2026-11-30 · 1816, the Year Without a Summer: a volcano and a missing season
-- [ ] The Iron Pillar of Delhi: 1,600 years without rusting
+- [x] 2026-12-01 · The Iron Pillar of Delhi: 1,600 years without rusting
 - [ ] Lake Nyos, 1986: the lake that released a deadly gas cloud
 - [ ] The Voynich Manuscript: a book nobody can read
 - [ ] The Bloop, 1997: the loudest unexplained sound in the ocean
