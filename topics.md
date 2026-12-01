@@ -9,7 +9,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-11-29 · The Antikythera Mechanism: a 2,000-year-old computer
 - [x] 2026-11-30 · 1816, the Year Without a Summer: a volcano and a missing season
 - [x] 2026-12-01 · The Iron Pillar of Delhi: 1,600 years without rusting
-- [ ] Lake Nyos, 1986: the lake that released a deadly gas cloud
+- [x] 2026-12-02 · Lake Nyos, 1986: the lake that released a deadly gas cloud
 - [ ] The Voynich Manuscript: a book nobody can read
 - [ ] The Bloop, 1997: the loudest unexplained sound in the ocean
 - [ ] Göbekli Tepe: a temple older than farming
