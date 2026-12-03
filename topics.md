@@ -11,7 +11,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-12-01 · The Iron Pillar of Delhi: 1,600 years without rusting
 - [x] 2026-12-02 · Lake Nyos, 1986: the lake that released a deadly gas cloud
 - [x] 2026-12-03 · The Voynich Manuscript: a book nobody can read
-- [ ] The Bloop, 1997: the loudest unexplained sound in the ocean
+- [x] 2026-12-04 · The Bloop, 1997: the loudest unexplained sound in the ocean
 - [ ] Göbekli Tepe: a temple older than farming
 - [ ] The Library of Alexandria: how it was really lost
 - [ ] The Mary Celeste, 1872: a ship found sailing with nobody aboard
