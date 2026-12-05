@@ -32,7 +32,7 @@ spec = importlib.util.spec_from_file_location('ep', os.path.join(ep_dir, 'scenes
 ep = importlib.util.module_from_spec(spec); sys.path.insert(0, ep_dir); spec.loader.exec_module(ep)
 SCENES = ep.SCENES
 SPOKEN = getattr(ep, 'SPOKEN', {})
-OUTRO = getattr(ep, 'OUTRO', 'Follow for more unexplained history.')
+OUTRO = getattr(ep, 'OUTRO', 'What do you think? Tell me in the comments, and follow for a new mystery every day.')
 VOICE = getattr(ep, 'VOICE', 'bm_george')
 SPEED = getattr(ep, 'SPEED', 0.92)
 

@@ -1,6 +1,6 @@
-# Daily long video: make and schedule one long video
+# Weekly long video: make and schedule one long video
 
-One long, horizontal video a day: the full version of the story told in that day's Short. Read `CHANNEL_RULES.md` first; its rules override everything here. The steps match `DAILY_RUN.md` except where noted.
+One long, horizontal video a week: the full version of the week's best-performing Short. Read `CHANNEL_RULES.md` first; its rules override everything here. The steps match `DAILY_RUN.md` except where noted.
 
 ## 1. Set up
 
@@ -10,10 +10,10 @@ bash pipeline/setup.sh
 
 ## 2. Pick the date and topic
 
-- The posting slot is **19:00 India time** (Asia/Calcutta) **tomorrow**. The run happens in the early afternoon, after the daily Short run has scheduled tomorrow's Short.
-- Check the Metricool planner with `getScheduledPosts` for tomorrow. If it already has a long video (a post at 19:00, or a YouTube post whose type is `video`), stop: tomorrow is already done.
-- The Short at 16:00 on the same day is expected. Long videos are the one exception to "one post a day". Never schedule two long videos on the same day.
-- Topic: the Short scheduled for tomorrow (its `[x]` line in `topics.md` carries tomorrow's date), so the Short and the long video tell the same story on the same day. If that topic already has a folder in `long/`, or tomorrow has no Short, use the most recent `[x]` topic that has no folder in `long/` yet.
+- The posting slot is **Sunday 22:30 India time** (Asia/Calcutta), the coming Sunday. The run happens on Saturday afternoon.
+- Check the Metricool planner with `getScheduledPosts` for that Sunday. If it already has a long video (a YouTube post whose type is `video`), stop: this week is already done.
+- The Short on the same Sunday is expected. Never schedule two long videos in the same week.
+- Topic: the Short from the last 7 days with the most YouTube views. Use Metricool's YouTube analytics (`getAnalyticsAvailableMetrics` / `getAnalyticsDataByMetrics`) if they give per-video views. Otherwise use the most recent `[x]` topic in `topics.md` that has no folder in `long/` yet. Skip any topic that already has a folder in `long/`.
 - Slug: `<posting date>-<short-name>-long`, for example `2026-11-29-wow-signal-long`.
 
 ## 3. Research
@@ -28,7 +28,7 @@ Create `long/<slug>/scenes.py` and `meta.json`, modelled on `long/2026-11-29-wow
 - Horizontal 1920×1080. Build with `HM_FORMAT=long` (it switches `lib.py` to the long layout: captions centred at y≈940, top label at y=70). Keep visuals between y=110 and y=830.
 - Each caption chunk must fit on **2 lines** (≈90 characters). Split longer sentences into chunks with "…".
 - Same visual rules as the Shorts: maps, skies, landscapes, objects, buildings, diagrams and text only. **No people, animals or birds. No music.** Natural sounds only in `SFX`.
-- Last spoken line stays "Follow for more unexplained history." (the default outro).
+- The last spoken line is the default outro (a comment question plus follow), or an episode `OUTRO` that asks the episode's own question.
 - `meta.json`: `{"title", "description", "tags", "sources"}`. The description has a 1–2 sentence summary, chapter timestamps (`0:00 Intro` first, computed from the built timeline), and the sources list.
 
 ## 5. Check before the full render
@@ -64,7 +64,7 @@ Check both raw links return HTTP 200:
 
 ## 9. Schedule in Metricool
 
-Brand `8303864`, timezone `Asia/Calcutta`, 19:00 on the posting date. Providers: **youtube and facebook only** (not Instagram). Media: the raw mp4 link. `text`: the description from `meta.json`.
+Brand `8303864`, timezone `Asia/Calcutta`, 22:30 on the posting Sunday. Set `firstCommentText` to a two-choice question about the episode. Providers: **youtube and facebook only** (not Instagram). Media: the raw mp4 link. `text`: the description from `meta.json`.
 
 - `youtubeData`: `{"title": <title>, "type": "video", "privacy": "public", "madeForKids": false, "category": "EDUCATION", "tags": [...]}`
 - `facebookData`: `{"type": "POST", "title": <title>}`
@@ -72,4 +72,4 @@ Brand `8303864`, timezone `Asia/Calcutta`, 19:00 on the posting date. Providers:
 
 ## 10. Report
 
-Send the owner the video file, the title, the posting date and time, the sources, and how to cancel: delete the post in the Metricool planner before 7 PM on the posting date.
+Send the owner the video file, the title, the posting date and time, the sources, and how to cancel: delete the post in the Metricool planner before 10:30 PM on the posting Sunday. Also remind the owner to set this long video as the **Related video** on its Short in YouTube Studio, which sends Short viewers to it.

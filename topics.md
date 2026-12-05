@@ -14,21 +14,27 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-12-04 · The Bloop, 1997: the loudest unexplained sound in the ocean
 - [x] 2026-12-05 · Göbekli Tepe: a temple older than farming
 - [x] 2026-12-06 · The Library of Alexandria: how it was really lost
+- [ ] Ball lightning: the glowing orbs science struggled to explain
+- [ ] 'Oumuamua, 2017: the first visitor from another star
+- [ ] The Krakatoa eruption, 1883: the loudest sound in recorded history
+- [ ] Tabby's Star: the star that dims in ways nobody can explain
+- [ ] The Hessdalen Lights, Norway: lights that appear in a valley
+- [ ] The Hoba meteorite, Namibia: the biggest meteorite never moved
+- [ ] Sailing stones of Death Valley: rocks that move by themselves
+- [ ] Fast radio bursts: millisecond flashes from across the universe
+- [ ] Betelgeuse's Great Dimming, 2019: was the star about to explode?
+- [ ] Zealandia: the hidden eighth continent
+- [ ] Red sprites: lightning that shoots up into space
+- [ ] The Taos Hum: a sound only some people can hear
 - [ ] The Mary Celeste, 1872: a ship found sailing with nobody aboard
 - [ ] The Nazca Lines: drawings only visible from the sky (show geometric lines only)
 - [ ] The Great Molasses Flood, Boston 1919: a wave of syrup
-- [ ] The Taos Hum: a sound only some people can hear
 - [ ] Kuldhara, Rajasthan: a village abandoned overnight
 - [ ] The Baghdad Battery: an ancient battery, or not?
 - [ ] Ibn al-Haytham and the camera obscura: how light was first explained
 - [ ] The Dyatlov Pass incident, 1959: what science now says
 - [ ] The Lost City of Ubar: found by satellite
-- [ ] Ball lightning: the glowing orbs science struggled to explain
 - [ ] The 1908 Messina earthquake and tsunami: how a city vanished in 37 seconds
 - [ ] The Roanoke Colony: a word carved on a post
-- [ ] Sailing stones of Death Valley: rocks that move by themselves
-- [ ] The Hessdalen Lights, Norway: lights that appear in a valley
 - [ ] The Pyramids' missing casing stones: where the white shell went
-- [ ] The Krakatoa eruption, 1883: the loudest sound in recorded history
-- [ ] Zealandia: the hidden eighth continent
 - [ ] The Medieval "Little Ice Age": when the River Thames froze

@@ -19,9 +19,9 @@ Faceless channel: **unexplained history, investigated with science.** Every vide
 ## Narration
 
 - AI narrator voice `bm_george` (Kokoro, British male, documentary tone), speed 0.92.
-- Calm, factual, curious. Short sentences. Hook in the first 3 seconds.
+- Calm, factual, curious. Short sentences. The hook comes in the first 2 seconds (see Growth playbook).
 - Spell numbers out in `SPOKEN` when the voice might misread them.
-- Last spoken line: "Follow for more unexplained history."
+- Last spoken line (the default `OUTRO` in `pipeline/build.py`): "What do you think? Tell me in the comments, and follow for a new mystery every day." An episode may set its own `OUTRO` that asks its own question, ending with "follow for a new mystery every day."
 
 ## Accuracy
 
@@ -31,8 +31,22 @@ Faceless channel: **unexplained history, investigated with science.** Every vide
 
 ## Format
 
-- **Daily Short:** 45–80 seconds, 8–10 scenes, one topic, one surprising question.
-- Posted at **4 PM India time** (Asia/Calcutta) on YouTube (Short), Instagram (Reel) and Facebook (Reel) through Metricool.
-- **Daily long video:** 6–8 minutes, horizontal 1920×1080, the full version of that day's Short, in numbered chapters. Posted **every day at 7 PM India time** on YouTube (video) and Facebook (video post). See `LONG_RUN.md`. This is the only case where two posts share a day: one Short at 4 PM and one long video at 7 PM.
+- **Daily Short:** 50–65 seconds, 8–10 scenes, one topic, one surprising question.
+- Posted at **9:30 PM India time** (21:30 Asia/Calcutta = 11 AM New York, 4 PM London) on YouTube (Short), Instagram (Reel) and Facebook (Reel) through Metricool. About half the audience is in the US, then India, the UK, the Philippines, Australia and Canada (YouTube Analytics, Nov–Dec 2026).
+- **Weekly long video:** 6–8 minutes, horizontal 1920×1080, the full version of the week's best Short, in numbered chapters. Posted **every Sunday at 10:30 PM India time** (12 PM New York) on YouTube (video) and Facebook (video post). See `LONG_RUN.md`. A Sunday may have one Short and one long video.
 - Title: one strong emotion or curiosity word at most, under 70 characters.
 - `madeForKids: false`, category `EDUCATION`.
+
+## Growth playbook
+
+From the first two weeks of YouTube Analytics (25 Nov to 2 Dec 2026): 94% of views came from the Shorts feed. Viewers who stayed watched about 83% of each Short, but only about 6 in 10 views counted as engaged, so many people swiped away in the first seconds. 14 subscribers came from about 4,900 views. Space and sky mysteries did best: Tunguska, the Wow! Signal and the Lonar crater lake. Every Short must do the following.
+
+1. **Hook in the first 2 seconds.** The first frame already shows the most dramatic picture of the episode (no fade-in, no empty sky, no slow map), plus a big 2–5 word hook in the middle of the screen, such as "NO CRATER?" or "72 SECONDS". The first spoken sentence is at most 14 words and states the most surprising fact or asks the question. Never open on background.
+2. **Change something every 2–3 seconds:** a new scene, a zoom, a number counting up or a flash. Nothing sits still for longer than 4 seconds.
+3. **Series label.** The first scene's `top_label` is `UNEXPLAINED FILES #<n>`, where n is that episode's line number among the `[x]` topics in `topics.md`. Keep the other scenes' labels as they are.
+4. **Loop.** The last caption line before the outro ties back to the opening question, so a replay feels natural.
+5. **End on a question.** The outro asks viewers to comment and follow (see Narration).
+6. **Pinned comment.** Every Metricool post sets `firstCommentText` to a short two-choice question about the episode, such as "Asteroid or comet? What's your guess?" Use plain text and no links.
+7. **Titles** (under 60 characters): a concrete number or a strange fact, plus what makes it impossible. Examples: "72 Seconds From Deep Space, and Never Heard Again"; "It Exploded With the Force of 1,000 Atomic Bombs… and Left No Crater". Never promise anything the video doesn't show.
+8. **Hashtags:** `#shorts` plus 2–3 topic tags. No more than 4 in total.
+9. **Topics:** space, sky and natural-phenomenon mysteries go first in `topics.md`. Lost-history topics fill the gaps.
