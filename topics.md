@@ -13,7 +13,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-12-03 · The Voynich Manuscript: a book nobody can read
 - [x] 2026-12-04 · The Bloop, 1997: the loudest unexplained sound in the ocean
 - [x] 2026-12-05 · Göbekli Tepe: a temple older than farming
-- [ ] The Library of Alexandria: how it was really lost
+- [x] 2026-12-06 · The Library of Alexandria: how it was really lost
 - [ ] The Mary Celeste, 1872: a ship found sailing with nobody aboard
 - [ ] The Nazca Lines: drawings only visible from the sky (show geometric lines only)
 - [ ] The Great Molasses Flood, Boston 1919: a wave of syrup
