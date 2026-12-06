@@ -1,1 +1,2 @@
 wall-cloud-lightning.jpg: ok (1251989 bytes, Public domain)
+wall-cloud-lightning.jpg: already there
