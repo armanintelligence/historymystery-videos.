@@ -29,7 +29,8 @@ Create `long/<slug>/scenes.py` and `meta.json`, modelled on `long/2026-11-29-wow
 - Each caption chunk must fit on **2 lines** (≈90 characters). Split longer sentences into chunks with "…".
 - Same visual rules as the Shorts: maps, skies, landscapes, objects, buildings, diagrams and text only. **No people, animals or birds. No music.** Natural sounds only in `SFX`.
 - The last spoken line is the default outro (a comment question plus follow), or an episode `OUTRO` that asks the episode's own question.
-- `meta.json`: `{"title", "description", "tags", "sources"}`. The description has a 1–2 sentence summary, chapter timestamps (`0:00 Intro` first, computed from the built timeline), and the sources list.
+- Real photos: reuse the Short's `photos/<short-slug>/` and add 3–6 more through `photos/requests/<long-slug>.json`, following **Real photos** in `CHANNEL_RULES.md` and step 3b of `DAILY_RUN.md`. `photo()` works in the long layout too.
+- `meta.json`: `{"title", "description", "tags", "sources"}`. The description has a 1–2 sentence summary, chapter timestamps (`0:00 Intro` first, computed from the built timeline), and the sources list. Add a "Photo credits" list after the sources (author, source, licence for each photo).
 
 ## 5. Check before the full render
 

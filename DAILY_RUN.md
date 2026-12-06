@@ -18,6 +18,27 @@ Read the **Growth playbook** in `CHANNEL_RULES.md` now. The hook, series label, 
 
 Search the web and open at least 3 reliable sources. Write down every number, date and name you will use. Drop any fact you can't confirm.
 
+## 3b. Real photos
+
+Read **Real photos** in `CHANNEL_RULES.md`. Find 1–3 free photos that fit the story: Wikimedia Commons (search the web for the Commons file page and note its exact `File:` title), or NASA, NOAA or USGS images (note the direct image link on a US-government host and the page it came from). Only photos with no people, animals or birds.
+
+Request them:
+
+```bash
+mkdir -p photos/requests
+cat > photos/requests/<slug>.json <<'JSON'
+{"photos": [
+  {"file": "storm.jpg", "commons": "File:Wall cloud with lightning - NOAA.jpg"},
+  {"file": "crater.jpg", "url": "https://images-assets.nasa.gov/image/.../...~large.jpg", "author": "NASA", "page": "https://images.nasa.gov/details/..."}
+]}
+JSON
+git add photos/requests/<slug>.json && git commit -m "Photo request: <slug>" && git -c push.negotiate=true push origin daily
+for i in $(seq 1 20); do sleep 15; git pull -q --rebase origin daily; [ -f photos/<slug>/credits.json ] && break; done
+cat photos/<slug>/fetch-log.txt photos/<slug>/credits.json
+```
+
+File names: lowercase letters, digits, `-` and `_`, ending `.jpg` or `.png`. Then open every photo you got and look at it in full. Drop any photo that shows a person, face, animal or bird, or doesn't really show what the script says. If nothing arrives within 5 minutes, carry on with drawn scenes only and mention it in the report.
+
 ## 4. Write the episode
 
 Create `episodes/<slug>/`:
@@ -25,10 +46,11 @@ Create `episodes/<slug>/`:
 - `scenes.py`, modelled on `episodes/2026-11-25-tunguska/scenes.py`:
   - 8–10 scenes, 50–65 seconds in total. Scene 1 is the hook: the most dramatic picture plus a big 2–5 word hook text, no fade-in, and `top_label` `UNEXPLAINED FILES #<n>`. Each scene is a function `fn(t) -> PIL.Image` (1080×1920), with a base duration in seconds and caption chunks.
   - Use `lib.py` helpers: `Cam`/`draw_map` for maps (real coastlines, rivers), `glow`, `stars`, `conifer`, `caption`, `top_label`, `text_c`.
+  - Show real photos with `photo(path, t, dur, zoom=..., pan=...)`: a slow zoom and pan over the photo, fading into the navy background above the captions. Lay only text, arrows, rings or labels over it. A real photo can be the hook if it is the most dramatic picture.
   - Draw only maps, skies, landscapes, objects, buildings, diagrams and text. **No people, animals or birds.**
   - Optionally set `OUTRO` to an episode-specific question that ends with "follow for a new mystery every day."
   - Add `SPOKEN` for numbers and names the voice might misread, and `SFX(tr, G)` with natural sounds only.
-- `meta.json`: `{"title": ..., "caption": ..., "first_comment": ..., "tags": [...], "sources": [{"title": ..., "url": ...}]}`. `first_comment` is the two-choice question for the pinned comment. The caption ends with at most 4 hashtags, including `#shorts`.
+- `meta.json`: `{"title": ..., "caption": ..., "first_comment": ..., "tags": [...], "sources": [{"title": ..., "url": ...}], "photos": [{"file": ..., "author": ..., "licence": ..., "page": ...}]}`. `first_comment` is the two-choice question for the pinned comment. If the Short uses photos, the caption has a short credit line (`Photo: <author> / <source> (<licence>).`) just before the hashtags. The caption ends with at most 4 hashtags, including `#shorts`.
 
 ## 5. Check before the full render
 
@@ -51,7 +73,7 @@ This writes `videos/<slug>.mp4`. Grab 6 frames with ffmpeg and look at them once
 Commit and push to the `daily` branch:
 
 ```bash
-git add episodes/<slug> videos/<slug>.mp4 topics.md
+git add episodes/<slug> videos/<slug>.mp4 topics.md photos/<slug>
 git commit -m "Short: <title>"
 git -c push.negotiate=true push origin daily
 ```
@@ -73,5 +95,5 @@ Use brand `8303864`, timezone `Asia/Calcutta`, **21:30** on the posting date. Se
 Send the channel owner:
 - the video file,
 - the title and posting time,
-- the sources, and
+- the sources, the photo credits, and
 - how to cancel: delete the post in the Metricool planner before 9:30 PM.

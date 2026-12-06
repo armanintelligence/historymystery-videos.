@@ -1,14 +1,54 @@
 {
   "title": "A Ball of Lightning Floated Down a Plane's Aisle in 1963",
-  "caption": "In 1963, a glowing sphere drifted out of an airliner's cockpit and down the aisle. In 2012, cameras in China finally caught ball lightning's light, and it pointed to burning soil. So what was inside that plane? #balllightning #lightning #science #shorts",
+  "caption": "In 1963, a glowing sphere drifted out of an airliner's cockpit and down the aisle. In 2012, cameras in China finally caught ball lightning's light, and it pointed to burning soil. So what was inside that plane? Photo: Brad Smull / NOAA (public domain). #balllightning #lightning #science #shorts",
   "first_comment": "Burning soil, or something we haven't discovered yet? What's your guess?",
-  "tags": ["ball lightning", "lightning", "ball lightning on a plane", "1963", "qinghai", "thunderstorm", "plasma", "unexplained phenomena", "weather mystery", "history", "mystery", "science", "unexplained"],
+  "tags": [
+    "ball lightning",
+    "lightning",
+    "ball lightning on a plane",
+    "1963",
+    "qinghai",
+    "thunderstorm",
+    "plasma",
+    "unexplained phenomena",
+    "weather mystery",
+    "history",
+    "mystery",
+    "science",
+    "unexplained"
+  ],
   "sources": [
-    {"title": "Britannica: Ball lightning", "url": "https://www.britannica.com/science/ball-lightning"},
-    {"title": "Britannica: Does Ball Lightning Exist?", "url": "https://www.britannica.com/story/does-ball-lightning-exist"},
-    {"title": "R. C. Jennison, Ball Lightning, Nature 224, 895 (1969)", "url": "https://www.nature.com/articles/224895a0"},
-    {"title": "APS Physics: First Spectrum of Ball Lightning (2014)", "url": "https://physics.aps.org/articles/v7/5"},
-    {"title": "Physics World: Burning soil fuels ball lightning (2014)", "url": "https://physicsworld.com/a/burning-soil-fuels-ball-lightning/"},
-    {"title": "PBS NOVA: Great Balls of Fire", "url": "https://www.pbs.org/wgbh/nova/article/great-balls-of-fire"}
+    {
+      "title": "Britannica: Ball lightning",
+      "url": "https://www.britannica.com/science/ball-lightning"
+    },
+    {
+      "title": "Britannica: Does Ball Lightning Exist?",
+      "url": "https://www.britannica.com/story/does-ball-lightning-exist"
+    },
+    {
+      "title": "R. C. Jennison, Ball Lightning, Nature 224, 895 (1969)",
+      "url": "https://www.nature.com/articles/224895a0"
+    },
+    {
+      "title": "APS Physics: First Spectrum of Ball Lightning (2014)",
+      "url": "https://physics.aps.org/articles/v7/5"
+    },
+    {
+      "title": "Physics World: Burning soil fuels ball lightning (2014)",
+      "url": "https://physicsworld.com/a/burning-soil-fuels-ball-lightning/"
+    },
+    {
+      "title": "PBS NOVA: Great Balls of Fire",
+      "url": "https://www.pbs.org/wgbh/nova/article/great-balls-of-fire"
+    }
+  ],
+  "photos": [
+    {
+      "file": "wall-cloud-lightning.jpg",
+      "author": "Brad Smull, NOAA Photo Library / NSSL",
+      "licence": "Public domain (NOAA, US government work)",
+      "page": "https://commons.wikimedia.org/wiki/File:Wall_cloud_with_lightning_-_NOAA.jpg"
+    }
   ]
 }

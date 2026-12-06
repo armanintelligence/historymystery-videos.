@@ -1,7 +1,8 @@
 """Episode: Ball lightning. The 1963 airliner sighting and the 2012 Qinghai spectrum.
-Visuals: an empty aircraft cabin, a plane plan view, maps, storm landscapes, a spectrum, soil.
+Visuals: an empty aircraft cabin, a plane plan view, maps, storm landscapes, a spectrum, soil,
+and one real public-domain storm photo (NOAA, photos/2026-12-07-ball-lightning/credits.json).
 No people, animals or birds (seats are empty)."""
-import math, numpy as np
+import math, os, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from lib import *
 
@@ -267,20 +268,12 @@ def storm_bg(d, t, y1=1060):
     d.rectangle([0, y1, W, H], fill=(10, 16, 12))
 
 
+PHOTO_STORM = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'photos',
+                           '2026-12-07-ball-lightning', 'wall-cloud-lightning.jpg')
+
 def s4(t):
-    img = Image.new('RGB', (W, H), BG)
-    d = ImageDraw.Draw(img, 'RGBA')
-    storm_bg(d, t)
-    for x, h in TREES4:
-        conifer(d, x, 1062, h, (14, 26, 18))
-    img = draw_bolt(img, bolt(11, 150, 300, 90, 1060), 1 - ramp(t, 0.25, 0.7))
-    img = flash(img, 0.4 * math.exp(-t * 6))
-    arr = to_arr(img)
-    for x, y, t0, col in ORBS4:
-        a = ramp(t, t0, t0 + 0.3)
-        if a > 0:
-            orb(arr, x, y + 10 * math.sin(t * 2 + x), 14, t + x, col, a)
-    img = to_img(arr)
+    # real photo (NOAA, public domain): a thunderstorm. Only text is laid over it.
+    img = photo(PHOTO_STORM, t, 4.5, zoom=(1.05, 1.2), pan=(0.4, 0.5, 0.8, 0.55), dim=0.9)
     d = ImageDraw.Draw(img, 'RGBA')
     k = ease(ramp(t, 0.5, 3.6))
     cm = int(round(lerp(1, 100, k)))

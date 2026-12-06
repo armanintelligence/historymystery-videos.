@@ -193,3 +193,41 @@ def conifer(d, x, base, h, fill, tilt=0.0):
     c, s = math.cos(tilt), math.sin(tilt)
     pts = [(x + px * c - py * s, base + px * s + py * c) for px, py in pts]
     d.polygon(pts, fill=fill)
+
+
+# ---------- real photos (free-to-use only; see CHANNEL_RULES.md "Real photos") ----------
+_PHOTOS = {}
+
+def load_photo(path):
+    if path not in _PHOTOS:
+        _PHOTOS[path] = Image.open(path).convert('RGB')
+    return _PHOTOS[path]
+
+
+def photo(path, t, dur, zoom=(1.0, 1.15), pan=(0.5, 0.5, 0.5, 0.5), top=0, bottom=None, dim=0.85, fade=220):
+    """Full-width frame showing a real photo with a slow Ken Burns move.
+
+    The photo covers y=top..bottom (default: down to just above the caption box) and fades into the
+    navy background over `fade` px at the bottom. zoom = (start, end) magnification, pan = (x0, y0, x1, y1)
+    focus point in 0..1 photo coordinates at the start and end. dim < 1 darkens it so text stays readable.
+    Never draw invented objects onto the photo: text, arrows, rings and labels only.
+    """
+    bottom = (H if LONG else 1300) if bottom is None else bottom
+    src = load_photo(path)
+    sw, sh = src.size
+    bw, bh = W, bottom - top
+    k = ease(t / dur) if dur > 0 else 0
+    z = lerp(zoom[0], zoom[1], k)
+    s = max(bw / sw, bh / sh) * z
+    cw, ch = bw / s, bh / s
+    fx, fy = lerp(pan[0], pan[2], k), lerp(pan[1], pan[3], k)
+    x0 = min(max(fx * sw - cw / 2, 0), sw - cw)
+    y0 = min(max(fy * sh - ch / 2, 0), sh - ch)
+    crop = src.transform((bw, int(bh)), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
+    arr = np.asarray(crop, np.float32) * dim
+    if fade and not LONG:
+        ramp_ = np.clip((bh - np.arange(bh, dtype=np.float32)) / fade, 0, 1)[:, None, None]
+        arr = arr * ramp_ + np.array(BG, np.float32) * (1 - ramp_)
+    img = Image.new('RGB', (W, H), BG)
+    img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)), (0, top))
+    return img

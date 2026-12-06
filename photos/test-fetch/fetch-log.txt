@@ -1,2 +1,0 @@
-wall-cloud-lightning.jpg: ok (1251989 bytes, Public domain)
-should-be-rejected.jpg: REJECTED, direct links only from US-government hosts, not example.com

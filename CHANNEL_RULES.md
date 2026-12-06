@@ -12,9 +12,20 @@ Faceless channel: **unexplained history, investigated with science.** Every vide
 
 - Dark navy background, amber (#FF963C) highlight, cyan (#6ED2FF) secondary, white text, Inter fonts.
 - Made of maps, diagrams, skies, landscapes, objects, buildings, cross-sections, globes and timelines, drawn in code (`pipeline/lib.py`).
+- Every Short also uses 1–3 **real photos** where good free ones exist (see Real photos below), shown with `photo()` from `pipeline/lib.py`.
 - Shorts: vertical 1080×1920, 30 fps. Keep important things between y=220 and y=1150. Captions go in the box at y≈1360, never at the very bottom or the right edge, where YouTube's buttons sit.
 - Long videos: horizontal 1920×1080, 30 fps, built with `HM_FORMAT=long`. Visuals between y=110 and y=830, captions centred at y≈940, at most 2 lines.
 - Burnt-in captions: every narrated line, with key words in amber.
+
+## Real photos
+
+Real photos make the story feel true, so every Short should use 1–3 of them, as long as they follow these rules:
+
+1. **Free to use only.** Public domain (NASA, NOAA, USGS and other US-government work), CC0, CC BY or CC BY-SA. Never copyrighted news, agency or stock photos (Getty, AP, Reuters, Alamy, Shutterstock), never NC or ND licences, never "fair use". When in doubt, leave it out.
+2. **Same content rules as everything else.** No people, faces, silhouettes, body parts, animals or birds anywhere in the photo, not even small in the background. No nudity. Look at every photo in full before using it.
+3. **Honest.** A photo shows only what it really shows: the real place, object, sky or event, or a clearly related one (e.g. a thunderstorm for a lightning story). Never paste invented objects onto a photo. Text, arrows, rings and labels are fine.
+4. **Credited.** `photos/<slug>/credits.json` records each photo's source page, author and licence. The post caption ends with a short credit line before the hashtags, e.g. `Photo: Brad Smull / NOAA (public domain).` CC BY and CC BY-SA photos must name the author and the licence.
+5. **How they get here.** The daily workspace can't download from image sites, so a GitHub Action (`.github/workflows/fetch-photos.yml`) does it: push `photos/requests/<slug>.json` and the Action adds the files and `credits.json` to the `daily` branch, usually within a minute. It checks Wikimedia Commons licences itself and rejects anything that isn't free. If no suitable photo exists or the fetch fails, the Short is made from drawn scenes only.
 
 ## Narration
 
