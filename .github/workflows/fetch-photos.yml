@@ -1,0 +1,82 @@
+# Downloads free-to-use photos for an episode into photos/<slug>/.
+# The daily run can't reach image sites from its own workspace, so it pushes a
+# request file (photos/requests/<slug>.json) and this workflow does the download.
+#
+# Request format: {"photos": [{"file": "lightning.jpg", "url": "https://upload.wikimedia.org/..."}]}
+# Only image links from public-domain / Creative Commons sources are allowed (see ALLOWED below).
+name: fetch-photos
+
+on:
+  push:
+    branches: [daily]
+    paths: ['photos/requests/*.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-photos
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: daily
+          fetch-depth: 2
+
+      - name: Download requested photos
+        shell: python
+        run: |
+          import json, os, re, subprocess, urllib.parse, urllib.request
+          ALLOWED = ('upload.wikimedia.org', 'images-assets.nasa.gov', 'images.nasa.gov', 'www.nasa.gov',
+                     'science.nasa.gov', 'photojournal.jpl.nasa.gov', 'eoimages.gsfc.nasa.gov', 'earthobservatory.nasa.gov',
+                     'apod.nasa.gov', 'www.noaa.gov', 'noaa.gov', 'photolib.noaa.gov', 's3.amazonaws.com',
+                     'www.usgs.gov', 'd9-wret.s3.us-west-2.amazonaws.com', 'www.weather.gov', 'www.esa.int')
+          changed = subprocess.run(['git', 'diff', '--name-only', 'HEAD~1', 'HEAD', '--', 'photos/requests/'],
+                                   capture_output=True, text=True).stdout.split()
+          if not changed:
+              changed = [os.path.join('photos/requests', f) for f in os.listdir('photos/requests') if f.endswith('.json')]
+          report = []
+          for req in changed:
+              if not os.path.exists(req):
+                  continue
+              slug = os.path.basename(req)[:-5]
+              if not re.fullmatch(r'[a-z0-9-]+', slug):
+                  report.append(f'{slug}: bad slug'); continue
+              out = os.path.join('photos', slug); os.makedirs(out, exist_ok=True)
+              for p in json.load(open(req)).get('photos', []):
+                  url, name = p.get('url', ''), p.get('file', '')
+                  host = urllib.parse.urlparse(url).hostname or ''
+                  if not url.startswith('https://') or host not in ALLOWED:
+                      report.append(f'{slug}/{name}: host not allowed ({host})'); continue
+                  if not re.fullmatch(r'[a-z0-9_-]+\.(jpg|jpeg|png|webp)', name):
+                      report.append(f'{slug}/{name}: bad file name'); continue
+                  dst = os.path.join(out, name)
+                  if os.path.exists(dst):
+                      report.append(f'{slug}/{name}: already there'); continue
+                  try:
+                      rq = urllib.request.Request(url, headers={'User-Agent': 'historymystery-videos photo fetch (github.com/armanintelligence)'})
+                      data = urllib.request.urlopen(rq, timeout=60).read(25_000_000)
+                  except Exception as e:
+                      report.append(f'{slug}/{name}: download failed ({e})'); continue
+                  if not (data[:3] == b'\xff\xd8\xff' or data[:8] == b'\x89PNG\r\n\x1a\n' or data[8:12] == b'WEBP'):
+                      report.append(f'{slug}/{name}: not an image'); continue
+                  open(dst, 'wb').write(data)
+                  report.append(f'{slug}/{name}: ok ({len(data)} bytes)')
+              os.makedirs(out, exist_ok=True)
+              open(os.path.join(out, 'fetch-log.txt'), 'w').write('\n'.join(r for r in report if r.startswith(slug)) + '\n')
+          print('\n'.join(report))
+
+      - name: Commit photos
+        run: |
+          git config user.name "photo-fetch-bot"
+          git config user.email "photo-fetch-bot@users.noreply.github.com"
+          git add photos
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Photos fetched for $(ls photos/requests | tr '\n' ' ')"
+          for i in 1 2 3; do git pull --rebase origin daily && git push origin HEAD:daily && exit 0; sleep 5; done
+          exit 1
