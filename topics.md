@@ -15,7 +15,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Add 
 - [x] 2026-12-05 · Göbekli Tepe: a temple older than farming
 - [x] 2026-12-06 · The Library of Alexandria: how it was really lost
 - [x] 2026-12-07 · Ball lightning: the glowing orbs science struggled to explain
-- [ ] 'Oumuamua, 2017: the first visitor from another star
+- [x] 2026-12-08 · 'Oumuamua, 2017: the first visitor from another star
 - [ ] The Krakatoa eruption, 1883: the loudest sound in recorded history
 - [ ] Tabby's Star: the star that dims in ways nobody can explain
 - [ ] The Hessdalen Lights, Norway: lights that appear in a valley

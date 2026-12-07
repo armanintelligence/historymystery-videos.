@@ -1,0 +1,20 @@
+{
+  "title": "In 2017, Something From Another Star Got an Invisible Push",
+  "caption": "In 2017, the first known object from another star whipped around our Sun at 87 km per second. It showed no tail, no dust, no gas, yet it sped away faster than gravity alone allows. An alien light sail? Or hydrogen hidden in its ice? Photos: R. Ratkowski / Pan-STARRS (public domain); ESO/K. Meech et al. (CC BY 4.0). #oumuamua #space #astronomy #shorts",
+  "first_comment": "Hydrogen ice or alien light sail? What's your guess?",
+  "tags": ["oumuamua", "interstellar object", "first interstellar visitor", "2017", "pan-starrs", "comet", "asteroid", "space mystery", "astronomy", "unexplained phenomena", "mystery", "science", "unexplained"],
+  "sources": [
+    {"title": "NASA Science: 'Oumuamua", "url": "https://science.nasa.gov/solar-system/comets/oumuamua/"},
+    {"title": "NASA/JPL: Solar System's First Interstellar Visitor Dazzles Scientists (2017)", "url": "https://www.jpl.nasa.gov/news/solar-systems-first-interstellar-visitor-dazzles-scientists/"},
+    {"title": "NASA: Our Solar System's First Known Interstellar Object Gets Unexpected Speed Boost (2018)", "url": "https://www.nasa.gov/news-release/our-solar-systems-first-known-interstellar-object-gets-unexpected-speed-boost/"},
+    {"title": "ESO eso1737: Astronomers Race to Study First Interstellar Asteroid (2017)", "url": "https://eso.org/public/news/eso1737/"},
+    {"title": "ESO eso1820: 'Oumuamua Gets a Boost (2018)", "url": "https://eso.org/public/news/eso1820"},
+    {"title": "Micheli et al., Non-gravitational acceleration in the trajectory of 1I/2017 U1, Nature 559 (2018)", "url": "https://ui.adsabs.harvard.edu/abs/2018Natur.559..223M/abstract"},
+    {"title": "UChicago News: A surprisingly simple explanation for 'Oumuamua's weird orbit (Bergner & Seligman, Nature 2023)", "url": "https://news.uchicago.edu/story/surprisingly-simple-explanation-interstellar-visitor-oumuamuas-weird-orbit"},
+    {"title": "NSF: Alien comet 'Oumuamua's weird orbit may have a surprisingly simple explanation (2023)", "url": "https://www.nsf.gov/news/alien-comet-oumuamuas-weird-orbit-may-have-surprisingly"}
+  ],
+  "photos": [
+    {"file": "panstarrs.jpg", "author": "R. Ratkowski", "licence": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Pan-STARRS_Observatory_(2019-12-4315).jpg"},
+    {"file": "deep-image.jpg", "author": "ESO/K. Meech et al.", "licence": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Combined_deep_image_of_%60Oumuamua_from_the_VLT_and_other_telescopes_(annotated)_(eso1737b).jpg"}
+  ]
+}
