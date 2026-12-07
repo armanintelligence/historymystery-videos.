@@ -1,0 +1,34 @@
+{
+  "deep-image.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Combined_deep_image_of_%60Oumuamua_from_the_VLT_and_other_telescopes_%28annotated%29_%28eso1737b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY 4.0",
+    "author": "ESO/K. Meech et al.",
+    "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso1737b\nThis tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "description": "This very deep combined image shows the interstellar asteroid ‘Oumuamua at the centre of the picture. It is surrounded by the trails of faint stars that are smeared as the telescopes tracked the moving asteroid. This image was created by combining multiple images from ESO’s Very Large Telescope as w",
+    "page": "https://commons.wikimedia.org/wiki/File:Combined_deep_image_of_%60Oumuamua_from_the_VLT_and_other_telescopes_(annotated)_(eso1737b).jpg"
+  },
+  "wht-image.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A2017U1_5gsmoothWHT_enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "Alan Fitzsimmons (Astrophysics Research Centre, Queen's University Belfast), Isaac Newton Group (https://www.ing.iac.es/ - Instituto de Astrofísica de Canarias) Derivative: nagualdesign",
+    "credit": "https://apod.nasa.gov/apod/ap171103.html (https://apod.nasa.gov/ : NASA : Government of the United States)",
+    "description": "1I/ʻOumuamua as shown here imaged with the 4.2 meter William Herschel Telescope on the Canary Islands is seen as a point of light in the centre of the image. Background stars appear linear because the telescope was centred on tracking the object through 5 minutes.[1] 1I/ʻOumuamua (Weryk 2017 [2]), i",
+    "page": "https://commons.wikimedia.org/wiki/File:A2017U1_5gsmoothWHT_enhanced.jpg"
+  },
+  "panstarrs.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pan-STARRS_Observatory_%282019-12-4315%29.jpg/1920px-Pan-STARRS_Observatory_%282019-12-4315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "Public domain",
+    "author": "R. Ratkowski",
+    "credit": "Pan-STARRS Observatory",
+    "description": "The Pan-STARRS Observatory is a 1.8-meter telescope located at the summit of Haleakalā, on Maui, Hawaii. For four years beginning in May 2010, the Pan-STARRS observatory surveyed the entire three-quarters of the sky visible from Hawaii many times in many colors of light. One of the survey's goals wa",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan-STARRS_Observatory_(2019-12-4315).jpg"
+  },
+  "haleakala.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Haleakala_Observatory_2017.jpg/1920px-Haleakala_Observatory_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY-SA 4.0",
+    "author": "Ekrem Canli",
+    "credit": "Own work",
+    "description": "Haleakala Observatory in the summit area of Haleakalā volcano",
+    "page": "https://commons.wikimedia.org/wiki/File:Haleakala_Observatory_2017.jpg"
+  }
+}

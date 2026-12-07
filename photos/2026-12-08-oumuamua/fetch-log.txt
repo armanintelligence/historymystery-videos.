@@ -1,0 +1,4 @@
+deep-image.jpg: ok (285884 bytes, CC BY 4.0)
+wht-image.jpg: ok (204414 bytes, Public domain)
+panstarrs.jpg: ok (160485 bytes, Public domain)
+haleakala.jpg: ok (576705 bytes, CC BY-SA 4.0)
