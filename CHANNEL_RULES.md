@@ -60,4 +60,4 @@ From the first two weeks of YouTube Analytics (25 Nov to 2 Dec 2026): 94% of vie
 6. **Pinned comment.** Every Metricool post sets `firstCommentText` to a short two-choice question about the episode, such as "Asteroid or comet? What's your guess?" Use plain text and no links.
 7. **Titles** (under 60 characters): a concrete number or a strange fact, plus what makes it impossible. Examples: "72 Seconds From Deep Space, and Never Heard Again"; "It Exploded With the Force of 1,000 Atomic Bombs… and Left No Crater". Never promise anything the video doesn't show.
 8. **Hashtags:** `#shorts` plus 2–3 topic tags. No more than 4 in total.
-9. **Topics:** space, sky and natural-phenomenon mysteries go first in `topics.md`. Lost-history topics fill the gaps.
+9. **Topics:** pick what people are searching for right now. `topics.md` is ranked by YouTube search demand and growth (vidIQ) plus timely news, refreshed weekly by the long-video run. When demand is similar, space, sky and natural-phenomenon mysteries go first. The weekly long video is the week's most viral Short (most views, else highest search demand).

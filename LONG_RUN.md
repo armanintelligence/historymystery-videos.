@@ -13,8 +13,21 @@ bash pipeline/setup.sh
 - The posting slot is **Sunday 22:30 India time** (Asia/Calcutta), the coming Sunday. The run happens on Saturday afternoon.
 - Check the Metricool planner with `getScheduledPosts` for that Sunday. If it already has a long video (a YouTube post whose type is `video`), stop: this week is already done.
 - The Short on the same Sunday is expected. Never schedule two long videos in the same week.
-- Topic: the Short from the last 7 days with the most YouTube views. Use Metricool's YouTube analytics (`getAnalyticsAvailableMetrics` / `getAnalyticsDataByMetrics`) if they give per-video views. Otherwise use the most recent `[x]` topic in `topics.md` that has no folder in `long/` yet. Skip any topic that already has a folder in `long/`.
+- Topic: the most viral of the Shorts from the last 7 days that have no folder in `long/` yet.
+  1. If Metricool's YouTube analytics (`getAnalyticsAvailableMetrics` / `getAnalyticsDataByMetrics`) give per-video views, take the Short with the most views.
+  2. Otherwise take the one whose topic has the highest search demand: the `/mo` figure noted on its line in `topics.md`. If vidIQ credits are available, you may re-check the candidates with `vidiq_keyword_research` (5 credits each).
+  3. If neither tells them apart, take the most recent one.
+  Skip any topic that already has a folder in `long/`.
 - Slug: `<posting date>-<short-name>-long`, for example `2026-11-29-wow-signal-long`.
+
+## 2b. Refresh the topic ranking for next week's Shorts
+
+Once a week, re-rank the open topics in `topics.md` by viral demand so the daily Shorts keep picking what people are searching for:
+
+- If vidIQ credits are available (`vidiq_balance` is free), check the next 8–10 open topics and any promising new ones with `vidiq_keyword_research` (estimated monthly searches, growth). Also run one `vidiq_keyword_research` in `rising` mode with `niche` set to "space mysteries" or "unexplained history mysteries", and one `vidiq_outliers` search for breakout mystery videos from the last month. Stay under about 60 credits a week.
+- Without credits, use `WebSearch`: upcoming dated sky events in the next two weeks (meteor showers, eclipses, comets), and recent news that reopens a mystery.
+- Reorder the open `[ ]` lines: highest demand and timely topics first, space and sky first when demand is similar. Update the `/mo` figures and the "checked" date in the intro. New topics follow the channel rules (no faces, no recent tragedies, no politics or religion). Never touch the `[x]` lines.
+- Commit `topics.md` with the long video ("Topics: weekly demand refresh") and mention the new top 3 in the report.
 
 ## 3. Research
 

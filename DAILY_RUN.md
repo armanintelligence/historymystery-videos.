@@ -10,7 +10,9 @@ bash pipeline/setup.sh
 
 ## 2. Pick the topic
 
-Take the first `[ ]` topic in `topics.md`. The episode slug is `<posting date>-<short-name>`, for example `2026-11-26-wow-signal`. The posting date is **tomorrow** (India time), which gives the owner a day to review. First check the Metricool planner with `getScheduledPosts`. If tomorrow already has a Short (a YouTube post of type `short`, at any time), use the first free day after it. Long videos (YouTube type `video`, see `LONG_RUN.md`) do not make the day busy.
+**Quick trend check first (2–3 minutes, no paid tools).** Run one or two `WebSearch` queries for big news in the last few days that fits the channel: a space or sky event (a meteor shower peak, an eclipse, a new interstellar object, a supernova), a natural phenomenon, or an archaeology find that reopens a mystery. Only if a story is clearly big right now, fits the channel rules (no recent tragedies with living victims, no politics or religion), and can be told without faces, add it as a new `[ ]` line at the top of the open topics in `topics.md`, or move its existing line there. A dated topic (like a meteor shower) that would post after its peak moves to the bottom. Otherwise keep the order: it is already ranked by search demand.
+
+Then take the first `[ ]` topic in `topics.md`. The episode slug is `<posting date>-<short-name>`, for example `2026-11-26-wow-signal`. The posting date is **tomorrow** (India time), which gives the owner a day to review. First check the Metricool planner with `getScheduledPosts`. If tomorrow already has a Short (a YouTube post of type `short`, at any time), use the first free day after it. Long videos (YouTube type `video`, see `LONG_RUN.md`) do not make the day busy.
 
 Read the **Growth playbook** in `CHANNEL_RULES.md` now. The hook, series label, loop, outro question and pinned comment are required.
 
