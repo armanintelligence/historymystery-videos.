@@ -18,7 +18,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from lib import W, H, FPS, LONG, caption, caps_at, ramp
+from lib import W, H, FPS, LONG, caption, caps_at, ramp, add_logo
 from sfx import Track, SR
 
 ep_dir = os.path.abspath(sys.argv[1])
@@ -112,7 +112,7 @@ def frame(s, t):
     if s is TL[-1]: fade = ramp(t, 0, 0.2)
     if fade < 1:
         img = Image.fromarray((np.asarray(img, np.float32) * fade).astype(np.uint8))
-    return img
+    return add_logo(img)
 
 if os.environ.get('PREVIEW'):
     # contact sheet of 2 frames per scene, for checking before the full render

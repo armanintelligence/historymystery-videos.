@@ -16,6 +16,7 @@ Faceless channel: **unexplained history, investigated with science.** Every vide
 - Shorts: vertical 1080×1920, 30 fps. Keep important things between y=220 and y=1150. Captions go in the box at y≈1360, never at the very bottom or the right edge, where YouTube's buttons sit.
 - Long videos: horizontal 1920×1080, 30 fps, built with `HM_FORMAT=long`. Visuals between y=110 and y=830, captions centred at y≈940, at most 2 lines.
 - Burnt-in captions: every narrated line, with key words in amber.
+- **Channel logo** (the round cosmic-hourglass badge, `pipeline/brand/logo_round.png`) sits in the **top-left corner of every frame** of every Short and long video. `pipeline/build.py` adds it automatically (`add_logo` in `lib.py`): 132 px at (34, 40) on Shorts, 112 px at (30, 26) on long videos. Keep the top-left corner free of important visuals and text: x < 190 and y < 190 on Shorts, x < 160 and y < 150 on long videos.
 
 ## Real photos
 

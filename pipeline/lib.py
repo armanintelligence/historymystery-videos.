@@ -231,3 +231,19 @@ def photo(path, t, dur, zoom=(1.0, 1.15), pan=(0.5, 0.5, 0.5, 0.5), top=0, botto
     img = Image.new('RGB', (W, H), BG)
     img.paste(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)), (0, top))
     return img
+
+
+# ---------- channel logo (top-left corner on every frame) ----------
+_LOGO = {}
+LOGO_SIZE = 112 if LONG else 132
+LOGO_POS = (30, 26) if LONG else (34, 40)
+
+def add_logo(img):
+    """Paste the round channel logo in the top-left corner. Call last, after captions and fades."""
+    if 'img' not in _LOGO:
+        lg = Image.open(os.path.join(HERE, 'brand', 'logo_round.png')).convert('RGBA')
+        _LOGO['img'] = lg.resize((LOGO_SIZE, LOGO_SIZE), Image.LANCZOS)
+    if img.mode != 'RGB':
+        img = img.convert('RGB')
+    img.paste(_LOGO['img'], LOGO_POS, _LOGO['img'])
+    return img
