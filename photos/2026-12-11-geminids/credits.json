@@ -6,5 +6,13 @@
     "credit": "https://noirlab.edu/public/images/20201213_sworl-cc/",
     "description": "Geminid meteor shower over Gemini North on 13 December 2020. Several Geminids are seen.",
     "page": "https://commons.wikimedia.org/wiki/File:Geminids_over_Gemini_North_2020_20201213_sworl-cc.jpg"
+  },
+  "phaethon-radar.jpg": {
+    "url": "https://images-assets.nasa.gov/image/PIA22185/PIA22185~orig.jpg",
+    "licence": "Public domain (US government work)",
+    "author": "NASA/JPL-Caltech/Arecibo Observatory",
+    "credit": "",
+    "description": "",
+    "page": "https://images.nasa.gov/details/PIA22185"
   }
 }

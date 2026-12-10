@@ -1,2 +1,4 @@
 geminids-gemini-north.jpg: ok (1293955 bytes, CC BY 4.0)
 phaethon-radar.jpg: not a JPEG/PNG
+geminids-gemini-north.jpg: already there
+phaethon-radar.jpg: ok (310108 bytes, Public domain (US government work))
