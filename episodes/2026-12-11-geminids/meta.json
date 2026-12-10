@@ -1,0 +1,18 @@
+{
+  "title": "Geminid Meteor Shower: 120 Meteors an Hour… From a Rock",
+  "caption": "The Geminid meteor shower peaks on the night of 13–14 December, with up to 120 meteors an hour under dark skies. Unlike most showers, its debris comes from a rock: asteroid 3200 Phaethon, found in satellite data in 1983. In 2023, NASA found its tail is sodium gas, not dust, yet the Geminid stream holds about a billion tons. So where did it all come from? Photos: International Gemini Observatory/NOIRLab/NSF/AURA (CC BY 4.0); Arecibo/NASA/NSF (public domain). #geminids #meteorshower #space #shorts",
+  "first_comment": "Ancient break-up, or something stranger? What's your guess?",
+  "tags": ["geminid meteor shower", "geminids", "geminids 2026", "meteor shower", "meteor shower tonight", "3200 phaethon", "phaethon asteroid", "rock comet", "shooting stars", "space mystery", "astronomy", "unexplained", "science"],
+  "sources": [
+    {"title": "NASA: Asteroid's Comet-Like Tail Is Not Made of Dust, Solar Observatories Reveal (2023)", "url": "https://www.nasa.gov/solar-system/asteroids-comets-meteors/asteroids/asteroids-comets-and-meteors/asteroids-comet-like-tail-is-not-made-of-dust-solar-observatories-reveal/"},
+    {"title": "NASA/JPL: Fizzing Sodium Could Explain Asteroid Phaethon's Comet-like Activity (2021)", "url": "https://www.nasa.gov/solar-system/fizzing-sodium-could-explain-asteroid-phaethons-cometlike-activity/"},
+    {"title": "Royal Museums Greenwich: Geminid meteor shower, dates and how to see it", "url": "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see"},
+    {"title": "Space.com: The Geminid meteor shower has begun (2026)", "url": "https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"},
+    {"title": "EarthSky: Rock comet 3200 Phaethon, parent of the Geminid meteor shower", "url": "https://earthsky.org/astronomy-essentials/rock-comet-3200-phaethon-geminid-meteor-shower/"},
+    {"title": "Farmers' Almanac: Geminid Meteor Shower 2026", "url": "https://farmersalmanac.com/geminid-meteor-shower-19860"}
+  ],
+  "photos": [
+    {"file": "geminids-gemini-north.jpg", "author": "International Gemini Observatory/NOIRLab/NSF/AURA", "licence": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Geminids_over_Gemini_North_2020_20201213_sworl-cc.jpg"},
+    {"file": "phaethon-radar.jpg", "author": "Arecibo/NASA/NSF (NASA/JPL-Caltech)", "licence": "Public domain (US government work)", "page": "https://images.nasa.gov/details/PIA22185"}
+  ]
+}
