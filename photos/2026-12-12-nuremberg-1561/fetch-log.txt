@@ -1,3 +1,4 @@
 halo-sundog-noaa.jpg: ok (1041435 bytes, Public domain)
 arcs-dogs-halos.jpg: ok (306638 bytes, Public domain)
 south-pole-halo.jpg: ok (404913 bytes, CC BY-SA 3.0)
+south-pole-halo.jpg: dropped by daily run (snow figures in the photo)

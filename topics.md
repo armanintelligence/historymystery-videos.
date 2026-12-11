@@ -21,7 +21,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Ever
 - [x] 2026-12-09 · The Dyatlov Pass incident, 1959: what science now says
 - [x] 2026-12-10 · The Mary Celeste, 1872: a ship found sailing with nobody aboard (ship and sea only) · 501K/mo, daily +150%; a 90-min Brew video passed 800K views in 3 weeks
 - [x] 2026-12-11 · The Geminids: the meteor shower that comes from a rock, not a comet (3200 Phaethon), posted before the 13–14 Dec peak
-- [ ] Nuremberg, 1561: the "sky battle" and the halo science behind it (sky and halo diagrams only, never the 1561 woodcut, which shows people) · 115K/mo, very low competition
+- [x] 2026-12-12 · Nuremberg, 1561: the "sky battle" and the halo science behind it (sky and halo diagrams only, never the 1561 woodcut, which shows people) · 115K/mo, very low competition
 - [ ] The Krakatoa eruption, 1883: the loudest sound in recorded history · 209K/mo, daily +150%
 - [ ] The Roanoke Colony: a word carved on a post · 276K/mo, daily +67%
 - [ ] Betelgeuse's Great Dimming, 2019: was the star about to explode? · 241K/mo, +33%; "supernova" searches +60%
