@@ -1,0 +1,42 @@
+{
+  "rock-gibraltar.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Rock_of_Gibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY-SA 2.0",
+    "author": "",
+    "credit": "",
+    "description": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Rock_of_Gibraltar.jpg"
+  },
+  "strait-gibraltar.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Strait_of_Gibraltar.jpg/1920px-The_Strait_of_Gibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY-SA 3.0 igo",
+    "author": "Envisat satellite",
+    "credit": "https://www.esa.int/spaceinimages/Images/2010/10/The_Strait_of_Gibraltar",
+    "description": "This Envisat radar image shows internal waves in the Strait of Gibraltar, between the southern coast of Spain (top) and the northern coast of Morocco. From space, internal waves can be detected very efficiently using Synthetic Aperture Radar (SAR) instruments that are sensitive to changes in the sma",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar.jpg"
+  },
+  "chronometer.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/British_Museum_Marine_Chronometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC0",
+    "author": "",
+    "credit": "BabelStone (Own work)",
+    "description": "Marine chronometer made by Thomas Earnshaw (Senior) that was used on the HMS Beagle.",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Marine_Chronometer.jpg"
+  },
+  "bay-of-fundy.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bay_of_Fundy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY-SA 3.0",
+    "author": "Tttrung",
+    "credit": "Created by the uploader, from two separated GFDL photographs (en:Image:Bay_of_Fundy_Low_Tide.jpg and en:Image:Bay_of_Fundy_High_Tide.jpg) taken in 1972 by Samuel Wantman.",
+    "description": "Bay of Fundy at high and low tide.",
+    "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy.jpg"
+  },
+  "gulf-gonave.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gulf_of_Gonave_NASA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "",
+    "credit": "",
+    "description": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Gulf_of_Gonave_NASA.jpg"
+  }
+}
