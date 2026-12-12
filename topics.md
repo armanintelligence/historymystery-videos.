@@ -2,7 +2,7 @@
 
 Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Every topic must be possible to tell with no living faces: maps, objects, skies, landscapes, diagrams.
 
-**Order = viral demand.** Open topics are ranked by how much people are searching and watching them right now (YouTube search volume and growth from vidIQ, breakout videos in the niche, and timely news), with space and sky topics first when demand is similar. The number after each topic is the estimated monthly YouTube searches for its main keyword (vidIQ, checked 7 Dec 2026), with recent growth where it was notable. The weekly long-video run refreshes this order (see `LONG_RUN.md`, step 2b), and the daily run moves a breaking topic to the top (see `DAILY_RUN.md`, step 2). Add new topics where their demand puts them, not just at the bottom.
+**Order = most searched first** (owner's decision, 12 Dec 2026). Open topics are ranked by estimated monthly YouTube searches for their main keyword, highest first. Growth, timely news and space/sky only break near-ties (within about 10%). A topic in big news right now, or a dated sky event, may jump to the top (see `DAILY_RUN.md`, step 2). Figures marked `est.` are Claude's own estimates, made when vidIQ had no credits; replace them with vidIQ numbers as soon as credits are available. A measured vidIQ figure stays above an estimate unless the estimate is clearly bigger (more than 1.5×). The number after each topic is the estimated monthly YouTube searches for its main keyword (vidIQ, checked 7 Dec 2026), with recent growth where it was notable. The weekly long-video run refreshes this order (see `LONG_RUN.md`, step 2b), and the daily run moves a breaking topic to the top (see `DAILY_RUN.md`, step 2). Add new topics where their demand puts them, not just at the bottom.
 
 - [x] 2026-11-25 · The Tunguska Event, 1908: a blast that left no crater
 - [x] 2026-11-26 · The Wow! Signal, 1977: 72 seconds from deep space
@@ -23,17 +23,21 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Ever
 - [x] 2026-12-11 · The Geminids: the meteor shower that comes from a rock, not a comet (3200 Phaethon), posted before the 13–14 Dec peak
 - [x] 2026-12-12 · Nuremberg, 1561: the "sky battle" and the halo science behind it (sky and halo diagrams only, never the 1561 woodcut, which shows people) · 115K/mo, very low competition
 - [x] 2026-12-13 · The Krakatoa eruption, 1883: the loudest sound in recorded history · 209K/mo, daily +150%
+- [ ] The Bermuda Triangle: what the shipping statistics really show · 777K/mo; "bermuda triangle explained" +100%
+- [ ] The Titanic, 1912: why the "unsinkable" ship sank in under 3 hours (ship, iceberg and sea only) · est. 1M+/mo (Claude estimate, not yet measured)
+- [ ] The Oak Island money pit: 200 years of digging · 574K/mo (falling from a peak)
+- [ ] Pompeii, 79 AD: a city buried in a day (Vesuvius, ruins, ash layers and maps only, never the body casts) · est. ~500K/mo (Claude estimate, not yet measured)
+- [ ] The Pyramids' missing casing stones: where the white shell went · "great pyramid" 500K/mo
+- [ ] Atlantis: what Plato actually wrote, and what geology says (maps, islands and diagrams only) · est. ~400K/mo (Claude estimate, not yet measured)
 - [ ] The Roanoke Colony: a word carved on a post · 276K/mo, daily +67%
 - [ ] Betelgeuse's Great Dimming, 2019: was the star about to explode? · 241K/mo, +33%; "supernova" searches +60%
-- [ ] The Bermuda Triangle: what the shipping statistics really show · 777K/mo; "bermuda triangle explained" +100%
-- [ ] The Hessdalen Lights, Norway: lights that appear in a valley · 45K/mo, +61%, low competition
-- [ ] Kuldhara, Rajasthan: a village abandoned overnight · 71K/mo, +60%, 87% of searches from India
-- [ ] Sailing stones of Death Valley: rocks that move by themselves · 44K/mo, +109%
 - [ ] The Nazca Lines: drawings only visible from the sky (show geometric lines only) · 159K/mo; "nazca lines mystery" +107%
-- [ ] The Oak Island money pit: 200 years of digging · 574K/mo (falling from a peak)
-- [ ] The Phaistos Disc: a 3,700-year-old clay disc nobody can read · 28K/mo, +89%
 - [ ] The real Jupiter impact: comet Shoemaker-Levy 9, 1994 (rides the viral "Jupiter 2011 incident" searches, but say plainly that the 2011 story is fiction)
+- [ ] Kuldhara, Rajasthan: a village abandoned overnight · 71K/mo, +60%, 87% of searches from India
+- [ ] The Hessdalen Lights, Norway: lights that appear in a valley · 45K/mo, +61%, low competition
+- [ ] Sailing stones of Death Valley: rocks that move by themselves · 44K/mo, +109%
 - [ ] The Baghdad Battery: an ancient battery, or not? · 35K/mo
+- [ ] The Phaistos Disc: a 3,700-year-old clay disc nobody can read · 28K/mo, +89%
 - [ ] Tabby's Star: the star that dims in ways nobody can explain · 20K/mo
 - [ ] Fast radio bursts: millisecond flashes from across the universe · 11K/mo, +100%
 - [ ] The Taos Hum: a sound only some people can hear
@@ -43,5 +47,4 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Ever
 - [ ] Ibn al-Haytham and the camera obscura: how light was first explained
 - [ ] The Lost City of Ubar: found by satellite
 - [ ] The 1908 Messina earthquake and tsunami: how a city vanished in 37 seconds
-- [ ] The Pyramids' missing casing stones: where the white shell went · "great pyramid" 500K/mo
 - [ ] The Medieval "Little Ice Age": when the River Thames froze

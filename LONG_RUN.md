@@ -22,11 +22,11 @@ bash pipeline/setup.sh
 
 ## 2b. Refresh the topic ranking for next week's Shorts
 
-Once a week, re-rank the open topics in `topics.md` by viral demand so the daily Shorts keep picking what people are searching for:
+Once a week, re-rank the open topics in `topics.md` by monthly searches, most searched first (owner's rule), so the daily Shorts keep picking what people search for most:
 
 - If vidIQ credits are available (`vidiq_balance` is free), check the next 8–10 open topics and any promising new ones with `vidiq_keyword_research` (estimated monthly searches, growth). Also run one `vidiq_keyword_research` in `rising` mode with `niche` set to "space mysteries" or "unexplained history mysteries", and one `vidiq_outliers` search for breakout mystery videos from the last month. Stay under about 60 credits a week.
-- Without credits, use `WebSearch`: upcoming dated sky events in the next two weeks (meteor showers, eclipses, comets), and recent news that reopens a mystery.
-- Reorder the open `[ ]` lines: highest demand and timely topics first, space and sky first when demand is similar. Update the `/mo` figures and the "checked" date in the intro. New topics follow the channel rules (no faces, no recent tragedies, no politics or religion). Never touch the `[x]` lines.
+- Without credits, act as the demand estimator yourself (see `DAILY_RUN.md`, step 2): keep the last measured figures, mark old ones `(stale)`, give new topics an `est.` figure from comparable measured topics, and use `WebSearch` for upcoming dated sky events and news that reopens a mystery. Also add 2–3 new high-demand topics that fit the channel rules.
+- Reorder the open `[ ]` lines by monthly searches, highest first. Timely topics and space/sky only break near-ties. Update the `/mo` figures and the "checked" date in the intro. New topics follow the channel rules (no faces, no recent tragedies, no politics or religion). Never touch the `[x]` lines.
 - Commit `topics.md` with the long video ("Topics: weekly demand refresh") and mention the new top 3 in the report.
 
 ## 3. Research
