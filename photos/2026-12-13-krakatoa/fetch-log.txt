@@ -1,0 +1,3 @@
+anak-krakatau-landsat-2026.jpg: ok (15609871 bytes, Public domain (US government work))
+krakatau-modis-2018.jpg: REJECTED, direct links only from US-government hosts, not assets.science.nasa.gov
+krakatoa-lithograph-1888.jpg: ok (2592083 bytes, Public domain)
