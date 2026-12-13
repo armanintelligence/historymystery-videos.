@@ -1,0 +1,26 @@
+{
+  "hurricane-andrew-1992.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Andrew_1992-08-23_1231Z_%28large%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "NOAA / Satellite and Information Service",
+    "credit": "http://www.class.noaa.gov/\n\nInventory ID:1998489, Dataset Name:NSS.HRPT.ND.D92236.S1231.E1243.B0663434.WI",
+    "description": "Hurricane Andrew on August 23 at 1231 UTC. This image was produced from data from NOAA-12, provided by NOAA.",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_1992-08-23_1231Z_(large).jpg"
+  },
+  "hurricane-andrew-landfall.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Andrew_1992-08-24_0916Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "NOAA",
+    "credit": "http://www.noaa.gov/andrewsatellite.html",
+    "description": "Hurricane Andrew landfalling in South Florida on August 24, 1992 with winds of up to 165 miles per hour. This satellite image was captured by NOAA-11.",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_1992-08-24_0916Z.jpg"
+  },
+  "gulf-stream-infrared.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Golfstrom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "User Sommerstoffel on de.wikipedia",
+    "credit": "Originally from de.wikipedia; description page is (was) here\n\n22:23, 26. Mai 2004 Sommerstoffel 363 x 363 (54.220 Byte) (Golfstrom (Quelle: NASA))",
+    "description": "Golfstrom (Quelle: NASA)\n\nPublic Domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Golfstrom.jpg"
+  }
+}
