@@ -23,7 +23,7 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Ever
 - [x] 2026-12-11 · The Geminids: the meteor shower that comes from a rock, not a comet (3200 Phaethon), posted before the 13–14 Dec peak
 - [x] 2026-12-12 · Nuremberg, 1561: the "sky battle" and the halo science behind it (sky and halo diagrams only, never the 1561 woodcut, which shows people) · 115K/mo, very low competition
 - [x] 2026-12-13 · The Krakatoa eruption, 1883: the loudest sound in recorded history · 209K/mo, daily +150%
-- [ ] The Bermuda Triangle: what the shipping statistics really show · 777K/mo; "bermuda triangle explained" +100%
+- [x] 2026-12-14 · The Bermuda Triangle: what the shipping statistics really show · 777K/mo (vidIQ, 7 Dec 2026); "bermuda triangle explained" +100%
 - [ ] The Titanic, 1912: why the "unsinkable" ship sank in under 3 hours (ship, iceberg and sea only) · est. 1M+/mo (Claude estimate, not yet measured)
 - [ ] The Oak Island money pit: 200 years of digging · 574K/mo (falling from a peak)
 - [ ] Pompeii, 79 AD: a city buried in a day (Vesuvius, ruins, ash layers and maps only, never the body casts) · est. ~500K/mo (Claude estimate, not yet measured)
