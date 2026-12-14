@@ -1,3 +1,4 @@
 wreck-bow.jpg: ok (1843041 bytes, Public domain)
 iceberg-1912.jpg: ok (149495 bytes, Public domain)
 iceberg-1912b.jpg: failed (file not found on Commons)
+wreck-bow.jpg: removed after review (sea lily and other small animals visible on the railing; channel rule: no animals)
