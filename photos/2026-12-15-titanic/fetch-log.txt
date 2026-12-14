@@ -1,0 +1,3 @@
+wreck-bow.jpg: ok (1843041 bytes, Public domain)
+iceberg-1912.jpg: ok (149495 bytes, Public domain)
+iceberg-1912b.jpg: failed (file not found on Commons)
