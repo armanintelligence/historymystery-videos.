@@ -1,0 +1,5 @@
+oak-island.png: ok (165626 bytes, CC BY-SA 3.0)
+oak-island-ns.jpg: failed (file not found on Commons)
+oak-island-aerial.jpg: failed (file not found on Commons)
+money-pit.jpg: failed (file not found on Commons)
+causeway.jpg: failed (file not found on Commons)
