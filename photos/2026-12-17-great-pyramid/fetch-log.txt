@@ -1,0 +1,4 @@
+khafre-sw.jpg: ok (630562 bytes, CC BY 2.0)
+kheops.jpg: ok (317310 bytes, CC BY 2.5)
+cheops02.jpg: REJECTED, licence 'Copyrighted free use' is not public domain / CC0 / CC BY / CC BY-SA
+giza-khufu.jpg: ok (505389 bytes, CC BY 2.0)
