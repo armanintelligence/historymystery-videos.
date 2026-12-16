@@ -26,8 +26,8 @@ Pick the first topic marked `[ ]`, then mark it `[x]` with the date posted. Ever
 - [x] 2026-12-14 · The Bermuda Triangle: what the shipping statistics really show · 777K/mo (vidIQ, 7 Dec 2026); "bermuda triangle explained" +100%
 - [x] 2026-12-15 · The Titanic, 1912: why the "unsinkable" ship sank in under 3 hours (ship, iceberg and sea only) · est. 1M+/mo (Claude estimate, not yet measured)
 - [x] 2026-12-16 · The Oak Island money pit: 200 years of digging · 574K/mo (vidIQ, 7 Dec 2026; falling from a peak)
+- [x] 2026-12-17 · The Pyramids' missing casing stones: where the white shell went · "great pyramid" 500K/mo (vidIQ, 7 Dec 2026); ranked above Pompeii (est. ~500K) because a measured figure stays above an estimate unless the estimate is more than 1.5× bigger
 - [ ] Pompeii, 79 AD: a city buried in a day (Vesuvius, ruins, ash layers and maps only, never the body casts) · est. ~500K/mo (Claude estimate, not yet measured)
-- [ ] The Pyramids' missing casing stones: where the white shell went · "great pyramid" 500K/mo
 - [ ] Atlantis: what Plato actually wrote, and what geology says (maps, islands and diagrams only) · est. ~400K/mo (Claude estimate, not yet measured)
 - [ ] The Roanoke Colony: a word carved on a post · 276K/mo, daily +67%
 - [ ] Betelgeuse's Great Dimming, 2019: was the star about to explode? · 241K/mo, +33%; "supernova" searches +60%
