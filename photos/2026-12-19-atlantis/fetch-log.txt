@@ -1,0 +1,3 @@
+santorini-iss.jpg: ok (500673 bytes, Public domain)
+gibraltar-iss.jpg: ok (88673 bytes, Public domain)
+atlantic-floor.jpg: ok (2236877 bytes, Public domain)

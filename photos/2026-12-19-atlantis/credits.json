@@ -1,0 +1,26 @@
+{
+  "santorini-iss.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/ISS017-E-5037_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "ISS Expedition 17 Crew. Caption by William L. Stefanov, NASA-JSC",
+    "credit": "http://earthobservatory.nasa.gov/Newsroom/NewImages/Images/ISS017-E-5037_lrg.jpghttp://eol.jsc.nasa.gov/scripts/sseop/photo.pl?mission=ISS017&amp;roll=E&amp;frame=5037",
+    "description": "THERA (SANTORINI) ISLAND, GREECE: The white rooftops of cities and towns trace the caldera rim on the island of Thera, and overlook the young central islands of Nea Kameni and Palaea Kameni, which both formed from lava domes and flows that started erupting approximately 1,400 years after the catacly",
+    "page": "https://commons.wikimedia.org/wiki/File:ISS017-E-5037_lrg.jpg"
+  },
+  "gibraltar-iss.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/ISS_Strait_of_Gibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "NASA/Chris Hadfield",
+    "credit": "https://twitter.com/Cmdr_Hadfield/status/321987226177269760/photo/1",
+    "description": "\"The Mediterranean's mouth - Gibraltar, Algeciras, Ceuta.\" Caption by astronaut Chris Hadfield on board the International Space Station.",
+    "page": "https://commons.wikimedia.org/wiki/File:ISS_Strait_of_Gibraltar.jpg"
+  },
+  "atlantic-floor.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Atlantic_bathymetry.jpg/1920px-Atlantic_bathymetry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "Public domain",
+    "author": "NOAA",
+    "credit": "http://www.ngdc.noaa.gov/mgg/image/2minrelief.html",
+    "description": "The Atlantic Ocean.",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantic_bathymetry.jpg"
+  }
+}
