@@ -1,0 +1,3 @@
+outer-banks-iss.jpg: ok (77333 bytes, Public domain)
+cypress-swamp.jpg: REJECTED, direct links only from US-government hosts, not d9-wret.s3.us-west-2.amazonaws.com
+cypress-trunk.jpg: REJECTED, direct links only from US-government hosts, not d9-wret.s3.us-west-2.amazonaws.com
