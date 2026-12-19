@@ -1,0 +1,34 @@
+{
+  "uss-cyclops.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/USS_Cyclops_%281910-1918%29_-_19-N-13451.jpg/1920px-USS_Cyclops_%281910-1918%29_-_19-N-13451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "credit": "This image has been extracted from another file",
+    "description": "USS Cyclops (1910-1918)",
+    "page": "https://commons.wikimedia.org/wiki/File:USS_Cyclops_(1910-1918)_-_19-N-13451.jpg"
+  },
+  "barbados-iss.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BarbadosFromISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "NASA/Chris Hadfield",
+    "credit": "Twitter",
+    "description": "\"Barbados. Bridgetown harbor is where I first learned to SCUBA dive. Who knew it would lead to walking in space?\" Caption by astronaut Chris Hadfield on board the International Space Station.",
+    "page": "https://commons.wikimedia.org/wiki/File:BarbadosFromISS.jpg"
+  },
+  "gulf-stream-temperature.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Gulf_Stream_water_temperature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "Donna Thomas/MODIS Ocean Group NASA/GSFC SST product by R. Evans et al., U. Miami",
+    "credit": "http://visibleearth.nasa.gov/view_rec.php?id=5248\n\nhttp://visibleearth.nasa.gov/data/ev253/ev25320_image04242003_1km.jpg",
+    "description": "False-color  image of the  temperature  of the  Gulf Stream\nIn this false-color Terra MODIS image, the Gulf Stream can be seen flowing to the northeast off of the United State’s eastern seaboard. This image is a false-color representation of water temperatures of the Atlantic, and since the Gulf Str",
+    "page": "https://commons.wikimedia.org/wiki/File:Gulf_Stream_water_temperature.jpg"
+  },
+  "bimini.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bimini_7S41000501056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "NASA/USGS",
+    "credit": "EarthExplorer, USGS",
+    "description": "Largest of the Bimini islands in the Bahamas.  The dark blue water is the deep ocean and the lighter area is the shallow water of the Great Bahama Bank.  Image acquired from space in 1984.",
+    "page": "https://commons.wikimedia.org/wiki/File:Bimini_7S41000501056.jpg"
+  }
+}
