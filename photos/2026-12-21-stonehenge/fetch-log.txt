@@ -1,0 +1,3 @@
+stonehenge-day.jpg: ok (604800 bytes, CC BY 2.0)
+stonehenge-sunset.jpg: ok (41562 bytes, CC BY-SA 2.0)
+stonehenge-closeup.jpg: ok (604919 bytes, Public domain)
