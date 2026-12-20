@@ -1,20 +1,4 @@
 {
-  "stonehenge-day.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1920px-Stonehenge2007_07_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY 2.0",
-    "author": "garethwiscombe",
-    "credit": "https://www.flickr.com/photos/garethwiscombe/1071477228/in/photostream/",
-    "description": "Stonehenge",
-    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
-  },
-  "stonehenge-sunset.jpg": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Stonehenge_Sunset_%281%29_-_geograph.org.uk_-_1626228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "licence": "CC BY-SA 2.0",
-    "author": "Peter Trimming",
-    "credit": "From geograph.org.uk",
-    "description": "Stonehenge Sunset (1). Sunset 16.01, and this image was taken at 15.40.  A large \"gallery\" had gathered, to make the most of the opportunity whilst the site was still open.\nhttps://www.english-heritage.org.uk/server/show/nav.16465\nExtract from the English Heritage website:\n\"The great and ancient sto",
-    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Sunset_(1)_-_geograph.org.uk_-_1626228.jpg"
-  },
   "stonehenge-closeup.jpg": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Stonehenge_Closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "licence": "Public domain",
@@ -22,5 +6,14 @@
     "credit": "",
     "description": "",
     "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Closeup.jpg"
+  },
+  "stonehenge-sunset-crop.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Stonehenge_Sunset_%281%29_-_geograph.org.uk_-_1626228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY-SA 2.0",
+    "author": "Peter Trimming",
+    "credit": "From geograph.org.uk",
+    "description": "Stonehenge Sunset (1). Sunset 16.01, and this image was taken at 15.40.  A large \"gallery\" had gathered, to make the most of the opportunity whilst the site was still open.\nhttps://www.english-heritage.org.uk/server/show/nav.16465\nExtract from the English Heritage website:\n\"The great and ancient sto",
+    "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Sunset_(1)_-_geograph.org.uk_-_1626228.jpg",
+    "note": "Cropped to the left part of the original (x 0-338, y 20-320) and upscaled 3x; the rest of the frame was left out because it showed a distant visitor and a possible bird."
   }
 }
