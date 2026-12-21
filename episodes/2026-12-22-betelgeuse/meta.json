@@ -1,0 +1,21 @@
+{
+  "title": "Betelgeuse Lost 2/3 of Its Light. Was It About to Explode?",
+  "caption": "Betelgeuse, the red giant in Orion about 650 light-years away, faded between October 2019 and February 2020, losing over two-thirds of its light (magnitude +0.5 to +1.7). Was the supernova coming? ESO's Very Large Telescope saw its southern part go dark, and Hubble showed it had blasted off part of its surface, several times the Moon's mass, which cooled into a dust cloud that hid its light. Its 400-day pulse stopped, at least for a while. In 2026, astronomers found strong evidence of a hidden companion star, Siwarha, two to three times the Sun's mass, circling about every six years. Betelgeuse probably won't explode for 100,000 years or more. Dust cloud or hidden companion? Photos: ALMA (ESO/NAOJ/NRAO)/E. O'Gorman/P. Kervella (CC BY 4.0); ESO/M. Montargès et al. (CC BY 4.0); Rogelio Bernal Andreo (CC BY-SA 3.0, cropped). #betelgeuse #supernova #space #shorts",
+  "first_comment": "Dust cloud or hidden companion star? What really made Betelgeuse fade?",
+  "tags": ["betelgeuse", "betelgeuse supernova", "betelgeuse dimming", "great dimming", "betelgeuse explosion", "betelgeuse companion", "siwarha", "supernova", "red supergiant", "orion", "space mystery", "astronomy", "unexplained"],
+  "sources": [
+    {"title": "ESO eso2109 (June 2021): Mystery of Betelgeuse's dip in brightness solved", "url": "https://eso.org/public/news/eso2109/"},
+    {"title": "NASA/Goddard via ScienceDaily (Aug 2022): Hubble sees red supergiant star Betelgeuse slowly recovering after blowing its top", "url": "https://www.sciencedaily.com/releases/2022/08/220811143029.htm"},
+    {"title": "EurekAlert (Aug 2022): same NASA release", "url": "https://www.eurekalert.org/news-releases/961629"},
+    {"title": "Space.com: Why does Betelgeuse keep fading?", "url": "https://space.com/stargazing/why-does-betelgeuse-keep-fading-the-mystery-of-orions-giant-star"},
+    {"title": "STScI/NASA (Jan 2026): NASA Hubble helps detect 'wake' of Betelgeuse's elusive companion star", "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-002"},
+    {"title": "BBC Sky at Night Magazine (Jan 2026): Betelgeuse companion star Siwarha", "url": "https://www.skyatnightmagazine.com/news/betelgeuse-companion-star-dimming"},
+    {"title": "ESO eso2611 (July 2026): Strongest evidence yet that Betelgeuse has a companion", "url": "https://eso.org/public/news/eso2611/"},
+    {"title": "EarthSky (July 2026): Has the Betelgeuse companion star been imaged?", "url": "https://earthsky.org/space/has-the-betelgeuse-companion-star-been-imaged/"}
+  ],
+  "photos": [
+    {"file": "alma.jpg", "author": "ALMA (ESO/NAOJ/NRAO)/E. O'Gorman/P. Kervella", "licence": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg"},
+    {"file": "dimming.jpg", "author": "ESO/M. Montargès et al.", "licence": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse%E2%80%99s_surface_before_and_during_its_2019%E2%80%932020_Great_Dimming_(eso2109a).jpg"},
+    {"file": "orion-top.jpg", "author": "Rogelio Bernal Andreo", "licence": "CC BY-SA 3.0 (cropped to the top 40%)", "page": "https://commons.wikimedia.org/wiki/File:Orion_Head_to_Toe.jpg"}
+  ]
+}
