@@ -1,0 +1,34 @@
+{
+  "orion.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Orion_Head_to_Toe.jpg/1920px-Orion_Head_to_Toe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY-SA 3.0",
+    "author": "Rogelio Bernal Andreo",
+    "credit": "http://deepskycolors.com/astro/JPEG/RBA_Orion_HeadToToes.jpg",
+    "description": "Photo taken by Rogelio Bernal Andreo in October 2010 of the Orion constellation showing the surrounding nebulas of the Orion Molecular Cloud complex.  Also captured is the red supergiant Betelgeuse (top left) and the famous belt of Orion composed of the OB stars Alnitak, Alnilam and Mintaka.  To the",
+    "page": "https://commons.wikimedia.org/wiki/File:Orion_Head_to_Toe.jpg"
+  },
+  "surface-vlt.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Betelgeuse_VLT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY 4.0",
+    "author": "ESO/VLT",
+    "credit": "https://www.eso.org/gallery/v/ESOPIA/Stars/phot-27b-09-fullres.tif.html",
+    "description": "Image of the supergiant star Betelgeuse obtained with the NACO adaptive optics instrument on ESO’s Very Large Telescope. The use of NACO combined with a so-called “lucky imaging” technique, allowed the astronomers to obtai. The image is based on data obtained in the near-infrared, through different ",
+    "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_VLT.jpg"
+  },
+  "dimming.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Betelgeuse%E2%80%99s_surface_before_and_during_its_2019%E2%80%932020_Great_Dimming_%28eso2109a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY 4.0",
+    "author": "ESO/M. Montargès et al.",
+    "credit": "This media was produced by the European Southern Observatory (ESO), under the identifier eso2109a\nThis tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "description": "These images, taken with the SPHERE instrument on ESO’s Very Large Telescope, show the surface of the red supergiant star Betelgeuse during its unprecedented dimming, which happened in late 2019 and early 2020. The image on the far left, taken in January 2019, shows the star at its normal brightness",
+    "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse%E2%80%99s_surface_before_and_during_its_2019%E2%80%932020_Great_Dimming_(eso2109a).jpg"
+  },
+  "alma.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Betelgeuse_captured_by_ALMA.jpg/1920px-Betelgeuse_captured_by_ALMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY 4.0",
+    "author": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella",
+    "credit": "http://www.eso.org/public/unitedkingdom/images/potw1726a/",
+    "description": "This orange blob shows the nearby star Betelgeuse, as seen by the Atacama Large Millimeter/submillimeter Array (ALMA). This is the first time that ALMA has ever observed the surface of a star and this first attempt has resulted in the highest-resolution image of Betelgeuse available. Betelgeuse is o",
+    "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg"
+  }
+}

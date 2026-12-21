@@ -1,0 +1,5 @@
+orion.jpg: ok (2205418 bytes, CC BY-SA 3.0)
+surface-vlt.jpg: ok (41789 bytes, CC BY 4.0)
+dimming.jpg: ok (92328 bytes, CC BY 4.0)
+dimming2.jpg: failed (file not found on Commons)
+alma.jpg: ok (102614 bytes, CC BY 4.0)
