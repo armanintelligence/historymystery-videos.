@@ -1,0 +1,20 @@
+{
+  "title": "The Yellowstone Supervolcano Grew a 30 km Bulge. Why?",
+  "caption": "In July 2025, GPS stations saw the ground on Yellowstone's north caldera rim, near Norris Geyser Basin, start to rise: a bulge about 30 km (19 miles) wide went up about an inch, then the rise paused in early 2026. Scientists think magma may be gathering and draining about 15 km down. The Yellowstone supervolcano's caldera is about 85 by 45 km, and it has had three giant eruptions: 2.1 million, 1.3 million and about 640,000 years ago. Is it overdue? The USGS says no: volcanoes don't keep schedules. Its magma chamber is only 5 to 15% molten, and in 2025 scientists found its top just 3.8 km down, venting gas like a pressure valve. Yearly odds of a super-eruption: about 1 in 730,000. Breathing, or waking up? Photos: Carsten Steger (CC BY-SA 4.0, cropped); Acroterion (CC BY-SA 4.0). #yellowstone #supervolcano #volcano #shorts",
+  "first_comment": "Is Yellowstone just breathing, or waking up? What's your guess?",
+  "tags": ["yellowstone supervolcano", "yellowstone", "yellowstone volcano", "yellowstone eruption", "supervolcano", "yellowstone caldera", "yellowstone bulge", "norris geyser basin", "grand prismatic spring", "volcano", "geology", "unexplained", "science"],
+  "sources": [
+    {"title": "USGS YVO (Jan 2026): The top Yellowstone geological stories of 2025 (uplift from July 2025 on the north caldera rim)", "url": "https://www.usgs.gov/observatories/yvo/news/top-yellowstone-geological-stories-2025"},
+    {"title": "Popular Science (Feb 2026): Yellowstone's supervolcano is creating a 19-mile bulge", "url": "https://www.popsci.com/environment/yellowstone-supervolcano-bulge/"},
+    {"title": "USGS Yellowstone volcano updates (1 Dec 2026: little net deformation since early 2026; alert level NORMAL)", "url": "https://www.usgs.gov/volcanoes/yellowstone/volcano-updates"},
+    {"title": "USGS: Summary of Yellowstone eruption history", "url": "https://www.usgs.gov/volcanoes/yellowstone/science/summary-yellowstone-eruption-history"},
+    {"title": "USGS FAQ: Is Yellowstone overdue for an eruption?", "url": "https://usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt"},
+    {"title": "USGS: Questions about supervolcanoes (1 in 730,000 yearly odds)", "url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes"},
+    {"title": "Rice University (Apr 2025): Rice researchers map volatile-rich cap under Yellowstone", "url": "https://news.rice.edu/news/2025/inside-yellowstones-fiery-heart-rice-researchers-map-volatile-rich-cap-offering-clues"},
+    {"title": "USGS YVO: Using custom earthquakes to define the top of Yellowstone's magma reservoir", "url": "https://usgs.gov/observatories/yvo/news/using-custom-earthquakes-define-top-yellowstones-magma-reservoir"}
+  ],
+  "photos": [
+    {"file": "prismatic.jpg", "author": "Carsten Steger", "licence": "CC BY-SA 4.0 (cropped to remove the boardwalk)", "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg"},
+    {"file": "porcelain.jpg", "author": "Acroterion", "licence": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Porcelain_Basin_YNP1.jpg"}
+  ]
+}

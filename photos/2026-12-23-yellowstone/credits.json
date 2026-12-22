@@ -1,28 +1,4 @@
 {
-  "prismatic-south.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 4.0",
-    "author": "Carsten Steger",
-    "credit": "Own work",
-    "description": "Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the south)",
-    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg"
-  },
-  "prismatic-east.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_east%29.jpg/1920px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_east%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 4.0",
-    "author": "Carsten Steger",
-    "credit": "Own work",
-    "description": "Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the east)",
-    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_east).jpg"
-  },
-  "steamboat.jpg": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Steamboat_Geyser_%289_August_2011%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "licence": "CC BY 2.0",
-    "author": "James St. John",
-    "credit": "https://www.flickr.com/photos/47445767@N05/8273439438/",
-    "description": "Steamboat Geyser, northeastern Back Basin, southeastern Norris Geyser Basin, Yellowstone Hotspot, northwestern Wyoming, USA on 9 August 2011.\nMajor eruptions at Steamboat Geyser are the tallest in the world.  This feature first appeared on 11 August 1878 after a hydrothermal explosion.  This was sim",
-    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_(9_August_2011)_5.jpg"
-  },
   "porcelain.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Porcelain_Basin_YNP1.jpg/1920px-Porcelain_Basin_YNP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY-SA 4.0",
@@ -30,5 +6,13 @@
     "credit": "Own work",
     "description": "The Porcelain Basin, Norris Geyser Basin, Yellowstone National Park, Wyoming, USA",
     "page": "https://commons.wikimedia.org/wiki/File:Porcelain_Basin_YNP1.jpg"
+  },
+  "prismatic.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY-SA 4.0",
+    "author": "Carsten Steger",
+    "credit": "Own work",
+    "description": "Aerial image of Grand Prismatic Spring in Yellowstone National Park (view from the south) (cropped: bottom 920 px of 1360 kept, so the boardwalk and visitors at the top are removed)",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg"
   }
 }
