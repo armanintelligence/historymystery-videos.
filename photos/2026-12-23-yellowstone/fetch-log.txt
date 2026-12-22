@@ -1,0 +1,4 @@
+prismatic-south.jpg: ok (830848 bytes, CC BY-SA 4.0)
+prismatic-east.jpg: ok (943242 bytes, CC BY-SA 4.0)
+steamboat.jpg: ok (328652 bytes, CC BY 2.0)
+porcelain.jpg: ok (646442 bytes, CC BY-SA 4.0)
