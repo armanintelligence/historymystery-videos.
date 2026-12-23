@@ -1,0 +1,1 @@
+aster.jpg: failed (<urlopen error [Errno 101] Network is unreachable>)
