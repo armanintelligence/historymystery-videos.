@@ -1,0 +1,6 @@
+aster.jpg: not a JPEG/PNG
+dd39.jpg: ok (1616742 bytes, CC BY-SA 4.0)
+dd49.jpg: ok (1399132 bytes, CC BY-SA 4.0)
+dd52.jpg: ok (1237657 bytes, CC BY-SA 4.0)
+dd55.jpg: ok (1350036 bytes, CC BY-SA 4.0)
+dd64.jpg: ok (1051169 bytes, CC BY-SA 4.0)
