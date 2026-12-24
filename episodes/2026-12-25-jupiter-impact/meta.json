@@ -1,0 +1,24 @@
+{
+  "title": "The 2011 Jupiter Incident Is Fake. The 1994 One Was Real",
+  "caption": "The viral 2011 Jupiter Incident is a made-up horror story: nobody has ever flown to Jupiter, and the only thing that set off for it in 2011 was NASA's robot probe Juno. But Jupiter really was hit. In March 1993, Carolyn and Gene Shoemaker and David Levy found comet Shoemaker-Levy 9, already torn into pieces by Jupiter's gravity after a close pass in July 1992. Between 16 and 22 July 1994, 21 fragments slammed into Jupiter at about 60 km per second. They hit the far side, and Jupiter's spin turned the impact sites into view within minutes. The biggest, fragment G, released an estimated 6 million megatons of energy and left a dark scar about as wide as Earth. It was the first collision of two solar system bodies ever observed. Could it happen to Earth? Photos: Hubble Space Telescope Comet Team / NASA; NASA, ESA, H. Weaver and E. Smith (STScI) (public domain); NASA Hubble (CC BY 2.0). #jupiter #space #2011jupiterincident #shorts",
+  "first_comment": "Could a comet like fragment G hit Earth one day: yes or no?",
+  "tags": ["2011 jupiter incident", "jupiter incident", "jupiter incident 2011", "jupiter", "shoemaker levy 9", "comet hits jupiter", "jupiter impact", "comet impact", "hubble", "space mystery", "astronomy", "planetary defense", "unexplained"],
+  "keyword": {"main": "2011 jupiter incident", "monthly_searches": "est. ~500K/mo (Claude estimate, 24 Dec 2026; vidIQ had 5 credits, under the 25-credit rule); viral since Nov 2026"},
+  "sources": [
+    {"title": "NASA Science: Comet Shoemaker-Levy 9", "url": "https://science.nasa.gov/solar-system/comets/p-shoemaker-levy-9"},
+    {"title": "NASA Goddard: How historic Jupiter comet impact led to planetary defense", "url": "https://www.nasa.gov/solar-system/how-historic-jupiter-comet-impact-led-to-planetary-defense/"},
+    {"title": "NASA NSSDC: Comet P/Shoemaker-Levy 9", "url": "https://nssdc.gsfc.nasa.gov/planetary/comet.html"},
+    {"title": "American Astronomical Society: This month in astronomical history, Comet Shoemaker-Levy 9", "url": "https://www.aas.org/posts/story/2016/07/month-astronomical-history-comet-shoemaker-levy-9"},
+    {"title": "Astronomy.com: Comet Shoemaker-Levy 9, the backstory and its impact", "url": "https://www.astronomy.com/science/comet-shoemaker-levy-9-the-backstory-and-its-impact/"},
+    {"title": "NASA Hubble: A large comet impact on Jupiter (fragment G site, 12,000 km ring)", "url": "https://science.nasa.gov/asset/hubble/a-large-comet-impact-on-jupiter/"},
+    {"title": "Newsweek (1 Aug 1994): Good show, Jove (fragment G, 6 million megatons)", "url": "https://www.newsweek.com/good-show-jove-189822"},
+    {"title": "JPL (Oct 1994): Fragment of Shoemaker-Levy 9 lights up Jupiter's night sky (Galileo)", "url": "https://www.jpl.nasa.gov/news/fragment-of-shoemaker-levy-9-lights-up-jupiters-night-sky/"},
+    {"title": "NASA NSSDC (5 Aug 2011): Juno launch release", "url": "https://nssdc.gsfc.nasa.gov/planetary/text/juno_pr_20110805.txt"},
+    {"title": "Content Rewards (Dec 2026): What is the 2011 Jupiter Incident? Meme and Roblox game", "url": "https://contentrewards.com/articles/2011-jupiter-incident.md"}
+  ],
+  "photos": [
+    {"file": "string.jpg", "author": "NASA, ESA, H. Weaver and E. Smith (STScI)", "licence": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Shoemaker-Levy_9_on_1994-05-17.png"},
+    {"file": "site.jpg", "author": "NASA Hubble", "licence": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_Impact_Site_on_Jupiter.jpg"},
+    {"file": "multi.jpg", "author": "Hubble Space Telescope Comet Team and NASA", "licence": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Color_Image_of_Multiple_P-Shoemaker-Levy_9_Comet_Impacts_on_Jupiter_(1994-34-179).jpg"}
+  ]
+}
