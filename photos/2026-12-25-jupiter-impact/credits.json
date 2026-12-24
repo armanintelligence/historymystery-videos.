@@ -1,0 +1,50 @@
+{
+  "scars.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jupiter_showing_SL9_impact_sites.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "Hubble Space Telescope Comet Team and NASA",
+    "credit": "https://hubblesite.org/contents/media/images/1994/34/179-Image.html",
+    "description": "Image of Jupiter with NASA's Hubble Space Telescope's Planetary Camera. Eight impact sites are visible. From left to right are the E/F complex (barely visible on the edge of the planet), the star shaped H site, the impact sites for tiny N, Q1, small Q2, and R, and on the far right limb the D/G compl",
+    "page": "https://commons.wikimedia.org/wiki/File:Jupiter_showing_SL9_impact_sites.jpg"
+  },
+  "multi.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Color_Image_of_Multiple_P-Shoemaker-Levy_9_Comet_Impacts_on_Jupiter_%281994-34-179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "Credit: Hubble Space Telescope Comet Team and NASA",
+    "credit": "Color Image of Multiple P/Shoemaker-Levy 9 Comet Impacts on Jupiter",
+    "description": "Image of Jupiter with NASA's Hubble Space Telescope's Planetary Camera. Eight impact sights are visible. From left to right are the E/F complex (barley visible on the edge of the planet), the star shaped H site, the impact sites for tiny N, Q1, small Q2, and R, and on the far right limb the D/G comp",
+    "page": "https://commons.wikimedia.org/wiki/File:Color_Image_of_Multiple_P-Shoemaker-Levy_9_Comet_Impacts_on_Jupiter_(1994-34-179).jpg"
+  },
+  "bruised.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%22Bruised%22_Jupiter_as_Seen_on_Last_Day_of_Comet_P-Shoemaker-Levy_9_Impacts_%281994-37-182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "Credit: NASA, ESA, and the Hubble Space Telescope Comet Team",
+    "credit": "\"Bruised\" Jupiter as Seen on Last Day of Comet P/Shoemaker-Levy 9 Impacts",
+    "description": "[right] A natural color NASA Hubble Space Telescope view of the full disk of the giant planet Jupiter shows numerous comet Shoemaker-Levy 9 impact sites as seen on July 22, 1994. The A impact site is on the lower left limb. From left to right the features are: the A site; the E-F complex near the wh",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Bruised%22_Jupiter_as_Seen_on_Last_Day_of_Comet_P-Shoemaker-Levy_9_Impacts_(1994-37-182).jpg"
+  },
+  "site.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Comet_Shoemaker-Levy_9_Impact_Site_on_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY 2.0",
+    "author": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/45750630355/",
+    "description": "This image of the giant planet Jupiter, taken by the Hubble Space Telescope, reveals the impact sites of fragments \"D\" and \"G\" from Comet Shoemaker-Levy 9.\nThe large feature was created by the impact of fragment \"G\" on July 18, 1994, at 3:28 a.m. EDT. It entered Jupiter's atmosphere from the south a",
+    "page": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_Impact_Site_on_Jupiter.jpg"
+  },
+  "fragments.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Comet_Fragments_Slam_into_Jupiter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY 2.0",
+    "author": "NASA Hubble",
+    "credit": "https://www.flickr.com/photos/144614754@N02/46613107662/",
+    "description": "In July 1994, 21 chunks of Comet Shoemaker-Levy 9, which had broken apart a year earlier, slammed into Jupiter. The Hubble Space Telescope recorded this spectacular event.\nThese images, beginning at lower right, chronicle the results of one such collision. Hubble began snapping pictures of the impac",
+    "page": "https://commons.wikimedia.org/wiki/File:Comet_Fragments_Slam_into_Jupiter.jpg"
+  },
+  "string.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Shoemaker-Levy_9_on_1994-05-17.png/1920px-Shoemaker-Levy_9_on_1994-05-17.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "Public domain",
+    "author": "NASA, ESA, and H. Weaver and E. Smith (STScI)",
+    "credit": "http://hubblesite.org/newscenter/archive/releases/1994/26/image/c/ (direct link)",
+    "description": "A NASA Hubble Space Telescope (HST) image of comet Shoemaker-Levy 9, taken on May 17, 1994, with the Wide Field Planetary Camera 2 (WFPC2) in wide field mode.\nWhen the comet was observed, its train of 21 icy fragments stretched across 1.1 million km (710 thousand miles) of space, or 3 times the dist",
+    "page": "https://commons.wikimedia.org/wiki/File:Shoemaker-Levy_9_on_1994-05-17.png"
+  }
+}
