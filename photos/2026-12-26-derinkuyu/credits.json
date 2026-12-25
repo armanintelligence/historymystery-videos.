@@ -1,12 +1,4 @@
 {
-  "d9843.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg/1920px-Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 3.0",
-    "author": "Nevit Dilmen (talk)",
-    "credit": "Own work",
-    "description": "Derinkuyu Underground City in Cappadocia, Turkey. Christians fled enemies and hid in these underground cities.",
-    "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg"
-  },
   "d9831.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/1920px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY-SA 3.0",
@@ -22,5 +14,14 @@
     "credit": "Own work by uploader, http://bjornfree.com/galleries.html",
     "description": "A typical view from inside the underground city in Derinkuyu, one of the largest underground complexes in Cappadocia. There are few artifacts left from the original builders, mainly just large rocks that was used to block the passage for intruders. \nMost of the \"cities\" are corridors, but some place",
     "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City.JPG"
+  },
+  "door.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg/1920px-Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "CC BY-SA 3.0",
+    "author": "Nevit Dilmen (talk)",
+    "credit": "Own work",
+    "description": "Derinkuyu Underground City in Cappadocia, Turkey. Christians fled enemies and hid in these underground cities.",
+    "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9843_Nevit_Enhancer.jpg",
+    "note": "Cropped to the left 1180 px (the rolling stone door only) so that visitors on the stairs at the right are removed."
   }
 }
