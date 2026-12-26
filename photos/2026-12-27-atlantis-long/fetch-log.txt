@@ -1,0 +1,4 @@
+richat-iss.jpg: ok (843425 bytes, Public domain)
+richat-srtm.jpg: ok (659039 bytes, Public domain)
+lost-city.jpg: ok (53970 bytes, Public domain)
+santorini-aster.jpg: ok (1054558 bytes, Public domain)
