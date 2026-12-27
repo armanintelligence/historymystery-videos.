@@ -1,34 +1,29 @@
 {
-  "bh1.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bhangarh.JPG/1920px-Bhangarh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 3.0",
-    "author": "Sky4saket",
-    "credit": "Own work",
-    "description": "Bhangarh (Devanāgarī: भानगढ़) is a ruined town in India that is famous for its historical ruins.",
-    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh.JPG"
-  },
-  "ruins.jpg": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bhangarh_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "licence": "CC BY-SA 3.0",
-    "author": "Harsh.barala",
-    "credit": "Own work",
-    "description": "This is a photo of ASI monument number",
-    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_ruins.jpg"
-  },
-  "entrance.jpg": {
+  "gate.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bhangarh_Fort_Entrance.JPG/1920px-Bhangarh_Fort_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY-SA 3.0",
     "author": "Navjot Singh",
     "credit": "Own work",
     "description": "This is a photo of ASI monument number",
-    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_Fort_Entrance.JPG"
+    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_Fort_Entrance.JPG",
+    "note": "Cropped at the bottom to leave out an unclear object on the lawn."
   },
-  "bh2.jpg": {
+  "town.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bhangarh_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC BY-SA 3.0",
+    "author": "Harsh.barala",
+    "credit": "Own work",
+    "description": "This is a photo of ASI monument number",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_ruins.jpg",
+    "note": "Right part only (x 900-1920), cropped to leave out visitors."
+  },
+  "plan.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bhangarh_rajasthan.jpg/960px-Bhangarh_rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY-SA 4.0",
     "author": "Vipin11144",
     "credit": "Own work",
     "description": "Guide map of Bhangarh Fort; Bhangarh is one of Asia's most haunted places",
-    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_rajasthan.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_rajasthan.jpg",
+    "note": "Cropped to the town plan, leaving out the emblem and the \"you are here\" figure."
   }
 }
