@@ -1,0 +1,4 @@
+bh1.jpg: ok (936808 bytes, CC BY-SA 3.0)
+ruins.jpg: ok (589802 bytes, CC BY-SA 3.0)
+entrance.jpg: ok (893958 bytes, CC BY-SA 3.0)
+bh2.jpg: ok (206807 bytes, CC BY-SA 4.0)
