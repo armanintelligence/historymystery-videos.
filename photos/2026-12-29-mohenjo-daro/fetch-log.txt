@@ -1,0 +1,6 @@
+bath.jpg: ok (931461 bytes, CC BY-SA 3.0)
+street.jpg: ok (1381539 bytes, CC BY-SA 3.0)
+lanes.jpg: ok (1951303 bytes, CC BY-SA 3.0)
+street2.jpg: ok (1344195 bytes, CC BY-SA 3.0)
+lower.jpg: ok (1009932 bytes, CC BY-SA 3.0)
+canal.jpg: ok (1704138 bytes, CC BY-SA 3.0)
