@@ -1,0 +1,4 @@
+midas.jpg: ok (777886 bytes, CC BY-SA 2.0)
+ugarit.jpg: ok (814109 bytes, CC BY-SA 4.0)
+hattusa.jpg: ok (97755 bytes, CC BY-SA 2.0)
+gordion.jpg: ok (503807 bytes, CC BY-SA 4.0)
