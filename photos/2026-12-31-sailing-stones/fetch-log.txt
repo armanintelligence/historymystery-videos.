@@ -1,0 +1,8 @@
+playa.jpg: ok (815502 bytes, CC BY-SA 4.0)
+nightsky.jpg: ok (415666 bytes, Public domain)
+racetrack_ca.jpg: failed (file not found on Commons)
+racetrack2.jpg: failed (file not found on Commons)
+trail1.jpg: failed (file not found on Commons)
+trail2.jpg: failed (file not found on Commons)
+grandstand.jpg: failed (file not found on Commons)
+rock3.jpg: failed (file not found on Commons)
