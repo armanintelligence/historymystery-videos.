@@ -1,0 +1,26 @@
+{
+  "topo.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Zealandia_topography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "Public domain",
+    "author": "World Data Center for Geophysics &amp; Marine Geology (Boulder, CO), National Geophysical Data Center, NOAA",
+    "credit": "Ultimate source: ETOPO2v2, a digital database of seafloor and land elevations. Actually cropped from Image:Pacific_elevation.jpg.",
+    "description": "Topographical map of the Zealandia continent.",
+    "page": "https://commons.wikimedia.org/wiki/File:Zealandia_topography.jpg"
+  },
+  "topomap.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Zealandia%2C_topographic_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "licence": "CC0",
+    "author": "Ulrich Lange, Bochum, Germany",
+    "credit": "http://topex.ucsd.edu/WWW_html/mar_topo.html; http://topex.ucsd.edu/marine_topo/jpg_images/topo10.jpg; http://topex.ucsd.edu/marine_topo/jpg_images/topo11.jpg; http://topex.ucsd.edu/marine_topo/jpg_images/topo14.jpg; http://topex.ucsd.edu/marine_topo/jpg_images/topo15.jpg",
+    "description": "Topographic map of Zealandia, based on bathymetry data from Scripps Institution of Oceanography, University of California, San Diego.Boundary is based on information which was given in: Nick Mortimer; Hamish Campbell (2014)       Zealandia - Our Continent Revealed, London:  Penguin Books, p. 54  ISB",
+    "page": "https://commons.wikimedia.org/wiki/File:Zealandia,_topographic_map.jpg"
+  },
+  "nzsat.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Satellite_image_of_New_Zealand_in_December_2002.jpg/1920px-Satellite_image_of_New_Zealand_in_December_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "licence": "Public domain",
+    "author": "Jacques Descloitres, MODIS Land Rapid Response Team at NASA GSFC",
+    "credit": "Taken from NASA's Visible Earth: [1]",
+    "description": "Satellite image of New Zealand in December 2002. NASA's description:\nThese stunning true-color images provide a rare, cloud-free look at the island nation of New Zealand, including most of its North and South Islands. This scene was acquired by the Moderate Resolution Imaging Spectroradiometer (MODI",
+    "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_New_Zealand_in_December_2002.jpg"
+  }
+}
