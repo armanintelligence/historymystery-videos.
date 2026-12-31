@@ -1,0 +1,18 @@
+{
+  "title": "Zealandia: A Hidden Continent That's 94% Underwater",
+  "caption": "Zealandia is a 4.9-million-square-kilometre slab of continental crust in the South Pacific, about two-thirds the size of Australia and more than 4,000 km long, and about 94% of it lies under the sea. Only New Zealand, New Caledonia and a few small islands stick out; its highest point is Aoraki / Mount Cook at 3,724 m. Why is it underwater? Its crust is mostly just 10 to 30 km thick, against 30 to 46 km for most continents, because it was stretched before it broke away from Gondwana more than 80 million years ago. Thin crust floats lower. In 2017 a team of 11 geologists argued in GSA Today that it is a true continent, and in 2023 rock samples dredged from the seabed completed its geological map. Around 25 to 23 million years ago it was at its deepest, and whether any land stayed dry is still debated. Photos: NOAA National Geophysical Data Center (public domain); Jacques Descloitres, MODIS Land Rapid Response Team / NASA GSFC (public domain). #zealandia #continent #geology #shorts",
+  "first_comment": "Lost continent or just a thin one? What do you think?",
+  "tags": ["zealandia", "zealandia continent", "hidden continent", "eighth continent", "8th continent", "lost continent", "sunken continent", "new zealand", "gondwana", "geology", "science explained", "unexplained mysteries", "history mystery"],
+  "keyword": {"main": "zealandia", "monthly_searches": "48K/mo, +38% (vidIQ, 31 Dec 2026)"},
+  "sources": [
+    {"title": "Mortimer et al. (2017), GSA Today: Zealandia: Earth's Hidden Continent (4.9 Mkm2; 94% submerged; crust typically 10-30 km, >40 km under parts of South Island, vs 30-46 km for most continents and ~7 km oceanic crust; Late Cretaceous crustal thinning before Gondwana breakup, ca. 105-85 Ma, breakup ca. 84 Ma; ~6x Madagascar; highest point Aoraki-Mount Cook 3724 m; 11 authors)", "url": "https://www.geosociety.org/gsatoday/archive/27/3/article/GSATG321A.1.htm"},
+    {"title": "GNS Science (Feb 2017): New hidden continent mostly underwater, scientists say (94% under the sea; crust 10-30 km thick)", "url": "https://www.gns.cri.nz/news/new-hidden-continent-mostly-underwater-scientists-say/"},
+    {"title": "GNS Science (Oct 2023): Zealandia just became the first continent to be completely mapped (4.9 million km2, 4300 km long; seabed rock samples dredged by New Zealand, Australian and French research ships; Mortimer et al. 2023, Tectonics)", "url": "https://www.gns.cri.nz/news/zealandia-just-became-the-first-ever-continent-to-be-completely-mapped/"},
+    {"title": "RNZ (2009): Oligocene drowning debate (deepest submergence around 25 to 23 million years ago; whether New Zealand drowned completely is debated, with plant DNA cited as evidence some land survived)", "url": "https://www.rnz.co.nz/news/ourchangingworld/545990/oligocene-drowning-debate"},
+    {"title": "Te Papa (2017): A right continental fuss: Zealandia explained (thin crust sits lower, which explains why 94% is submarine)", "url": "https://blog.tepapa.govt.nz/2017/06/01/a-right-continental-fuss-zealandia-explained/"}
+  ],
+  "photos": [
+    {"file": "topo.jpg", "author": "World Data Center for Geophysics & Marine Geology, National Geophysical Data Center, NOAA (ETOPO2v2)", "licence": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Zealandia_topography.jpg"},
+    {"file": "nzsat.jpg", "author": "Jacques Descloitres, MODIS Land Rapid Response Team at NASA GSFC", "licence": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_New_Zealand_in_December_2002.jpg"}
+  ]
+}
