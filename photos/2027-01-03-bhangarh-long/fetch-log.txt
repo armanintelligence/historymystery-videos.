@@ -1,0 +1,8 @@
+someshwar.jpg: ok (334110 bytes, CC BY-SA 3.0)
+shiv-complex.jpg: ok (948685 bytes, CC BY-SA 3.0)
+temple-fort.jpg: ok (869268 bytes, CC BY-SA 4.0)
+hills.jpg: ok (762442 bytes, CC BY-SA 4.0)
+scenic.jpg: ok (752884 bytes, CC BY-SA 4.0)
+landscape.jpg: ok (561505 bytes, CC BY 2.0)
+site4.jpg: ok (571174 bytes, CC BY-SA 4.0)
+khandit.jpg: ok (845691 bytes, CC BY-SA 4.0)
