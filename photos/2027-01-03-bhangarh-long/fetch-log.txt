@@ -6,3 +6,4 @@ scenic.jpg: ok (752884 bytes, CC BY-SA 4.0)
 landscape.jpg: ok (561505 bytes, CC BY 2.0)
 site4.jpg: ok (571174 bytes, CC BY-SA 4.0)
 khandit.jpg: ok (845691 bytes, CC BY-SA 4.0)
+Used after review on 2 Jan 2027: valley.jpg (from scenic.jpg), hill.jpg (from landscape.jpg), plaque.jpg (from the Short's bh1.jpg). Dropped: someshwar.jpg (stone bull figure and carved figures), shiv-complex.jpg, temple-fort.jpg, site4.jpg, khandit.jpg (visitors), hills.jpg (a visitor and unclear shapes on the lawn).

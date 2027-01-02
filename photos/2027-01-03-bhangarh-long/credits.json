@@ -1,66 +1,29 @@
 {
-  "someshwar.jpg": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/BhangarhSomeshwarTemple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "licence": "CC BY-SA 3.0",
-    "author": "Arindambasu2",
-    "credit": "Own work",
-    "description": "Somesvara/Someshwar Temple at Bhangarh, Rajasthan",
-    "page": "https://commons.wikimedia.org/wiki/File:BhangarhSomeshwarTemple.jpg"
-  },
-  "shiv-complex.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Complex_of_the_Shiv_Temple_in_Bhangarh.JPG/1920px-Complex_of_the_Shiv_Temple_in_Bhangarh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 3.0",
-    "author": "Arpita Roy08",
-    "credit": "Own work",
-    "description": "This is a photo of ASI monument number",
-    "page": "https://commons.wikimedia.org/wiki/File:Complex_of_the_Shiv_Temple_in_Bhangarh.JPG"
-  },
-  "temple-fort.jpg": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Temple_of_bhangarh_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "licence": "CC BY-SA 4.0",
-    "author": "Aabhas",
-    "credit": "Own work",
-    "description": "Somesvara/Someshwar Temple at Bhangarh fort, Rajasthan; scariest fort's temple",
-    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_bhangarh_fort.jpg"
-  },
-  "hills.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/On_the_lap_of_hills.jpg/1920px-On_the_lap_of_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 4.0",
-    "author": "Tushmit",
-    "credit": "Own work",
-    "description": "View to Somesvara Temple in Bhangarh‎ Fort. - Ancient site of bhangarh fort, notoriously known for its hauntedness, is a bonny place for a person seeking the ancient architecture. Its particular placement in the lap of hills with a water source and a temple nearby. Upon entering the premises one can",
-    "page": "https://commons.wikimedia.org/wiki/File:On_the_lap_of_hills.jpg"
-  },
-  "scenic.jpg": {
+  "valley.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Scenic_sight.jpg/1920px-Scenic_sight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY-SA 4.0",
     "author": "Tushmit",
     "credit": "Own work",
     "description": "View to Ganesh Temple (left) and Somesvara Temple (center) in Bhangarh‎ Fort, Rajasthan. Ancient site of bhangarh fort, notoriously known for its hauntedness, is a bonny place for a person seeking the ancient architecture. Its particular placement in the lap of hills with a water source and a temple",
-    "page": "https://commons.wikimedia.org/wiki/File:Scenic_sight.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Scenic_sight.jpg",
+    "note": "Left part only (x 0-1316 of 1920), cropped to leave out visitors on the right."
   },
-  "landscape.jpg": {
+  "hill.jpg": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Landscape_near_Bhangarh%2C_Rajasthan_%289240373168%29.jpg/1920px-Landscape_near_Bhangarh%2C_Rajasthan_%289240373168%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "licence": "CC BY 2.0",
     "author": "Vikramdeep Sidhu from Jhajjar, India",
     "credit": "Landscape",
     "description": "Landscape at Bhangarh‎ Fort, Rajasthan. Somesvara Temple on the right, and Ganesh Temple hidden behind the tree.",
-    "page": "https://commons.wikimedia.org/wiki/File:Landscape_near_Bhangarh,_Rajasthan_(9240373168).jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_near_Bhangarh,_Rajasthan_(9240373168).jpg",
+    "note": "Left part only (x 0-900 of 1920), cropped to leave out visitors near the temple."
   },
-  "site4.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ancient_site_4%2C_Bhangarh.jpg/1920px-Ancient_site_4%2C_Bhangarh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 4.0",
-    "author": "Adityavijayavargia",
+  "plaque.jpg": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bhangarh.JPG/1920px-Bhangarh.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "Sky4saket",
     "credit": "Own work",
-    "description": "This is a photo of ASI monument number",
-    "page": "https://commons.wikimedia.org/wiki/File:Ancient_site_4,_Bhangarh.jpg"
-  },
-  "khandit.jpg": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bhangarh_khandit_temple.jpg/1920px-Bhangarh_khandit_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "licence": "CC BY-SA 4.0",
-    "author": "Blvo",
-    "credit": "Own work",
-    "description": "this is Somesvara/Someshwar temple inside Bhangarh which was abondoned by black magician",
-    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh_khandit_temple.jpg"
+    "description": "ASI Jaipur Circle plaque 'Prachin Sthal, Bhangarh' (2010-11). Fetched by the photo Action for the Short (2026-12-28-bhangarh, commit 176c9a8) but not used there.",
+    "page": "https://commons.wikimedia.org/wiki/File:Bhangarh.JPG",
+    "note": "Cropped to the text, leaving out the emblem at the top."
   }
 }
